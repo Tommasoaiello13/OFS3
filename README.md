@@ -56,7 +56,10 @@ cloud or city model at run time.
 
 ## How it works
 
-<p align="center"><img alt="OF-S3 module map: the run and acquisition, the models on each frame and where each answer goes, the case, the composition and the outputs" src="docs/assets/ofs3_module_map.png" width="100%"><br>
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/ofs3_module_map_dark.png">
+  <img alt="OF-S3 module map: the run and acquisition, the models on each frame and where each answer goes, the case, the composition and the outputs" src="docs/assets/ofs3_module_map.png" width="100%">
+</picture><br>
 <sub>How the modules call each other, and where the answer of each model goes.</sub></p>
 
 <details>
