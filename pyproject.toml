@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "OFS3"
+version = "0.1.0"
+description = "OF-S³: occlusion-aware facade orthophotos from street-level imagery by segmentation, separation and station fusion."
+readme = "README.md"
+# PEP 639 licence expression; LICENSE and the third-party notices travel with every built distribution.
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+requires-python = ">=3.10"
+# Runtime dependencies only. Add one when a module needs it, not before.
+dependencies = [
+    "requests",
+    "numpy",
+    # fetch decodes each paid JPEG once to write the filter verdict.
+    "Pillow",
+    # TLS verified against the operating system store, so downloads work where an antivirus or a proxy re-signs
+    # HTTPS. Used per session (truststore.SSLContext), never through inject_into_ssl(), which the truststore
+    # documentation says must not be used by libraries or packages.
+    "truststore",
+]
+
+[project.scripts]
+# One command after the install: replay a finished run next to it and open the map at http://ofs3.localhost:8765/.
+ofs3-map = "ofs3.live_map.server:map_main"
+
+[project.urls]
+Repository = "https://github.com/TommasoAiello13/OFS3"
+
+[project.optional-dependencies]
+# Kept so that existing install lines keep working: truststore is now a base dependency (above).
+tls = ["truststore"]
+# Module 2 (segmentation): the model runtime; the package imports without them.
+# torchvision: transformers 5.8 builds the image processors of both Hub models with it (AutoImageProcessor refuses
+# to load without it); 0.27 is the release paired with torch 2.12 (torchvision declares torch ==2.12.1).
+# Bounded to the versions under which the documented zero-diff checks were run (config.SEG_MEASURED_WITH).
+seg = ["torch>=2.12,<2.13", "torchvision>=0.27,<0.28", "transformers>=5.8,<5.9", "opencv-python-headless>=4.13,<4.14"]
+# Module 0 (tilt): the LineSegmentDetector implementation is absent in OpenCV 3.4.6 to 3.4.15 and 4.1.0 to 4.5.3
+# (OpenCV 4.x class reference, cv::LineSegmentDetector), hence the lower bound.
+tilt = ["opencv-python>=4.5.4"]
+# Initial view decision (view_class): the encoder runtime. The probe is a set of plain arrays evaluated with numpy, so no
+# scikit-learn and no pickle are needed.
+view = ["torch>=2.12,<2.13", "torchvision>=0.27,<0.28", "transformers>=5.8,<5.9", "Pillow"]
+# Central building separator (separation): the instance model runtime; the building mask comes from module 2, hence
+# OpenCV. Bounded to the versions under which the decision parity was measured (separation.model.MEASURED_WITH).
+separation = ["torch>=2.12,<2.13", "torchvision>=0.27,<0.28", "transformers>=5.8,<5.9", "opencv-python-headless>=4.13,<4.14"]
+# Orthophoto chain: OpenCV, bounded as the seg extra, the version the module pages were measured under.
+orthophoto = ["opencv-python-headless>=4.13,<4.14"]
+# The command `python -m ofs3.run`: every module of a composition on one machine. psutil reads the memory
+# figures of the run record.
+run = ["torch>=2.12,<2.13", "torchvision>=0.27,<0.28", "transformers>=5.8,<5.9", "opencv-python-headless>=4.13,<4.14", "psutil", "matplotlib>=3.10,<3.11"]
+# scikit-image: a test compares the blob values of truncation with regionprops.
+dev = ["pytest", "scikit-image"]
+
+[tool.setuptools]
+package-dir = {"ofs3" = "."}
+packages = ["ofs3", "ofs3.acquisition", "ofs3.run", "ofs3.geometry", "ofs3.record", "ofs3.segmentation", "ofs3.view_class", "ofs3.separation", "ofs3.truncation", "ofs3.orthophoto", "ofs3.storeys", "ofs3.report", "ofs3.live_map"]
+
+[tool.setuptools.package-data]
+"ofs3.separation" = ["artefacts/*.json"]
+"ofs3.live_map" = ["page.html", "README.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "orthophoto/tests"]
+markers = ["tilt: needs OpenCV (pip install .[tilt]); deselect with -m \"not tilt\""]

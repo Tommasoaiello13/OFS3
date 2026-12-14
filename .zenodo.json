@@ -1,0 +1,23 @@
+{
+  "upload_type": "software",
+  "title": "OF-S³: occlusion-aware facade orthophotos from street-level imagery by segmentation, separation and station fusion",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Aiello, Tommaso"
+    }
+  ],
+  "description": "<p>Facade orthophotos from Street View panoramas, where every pixel states whether it was seen. Given a point, an address or a place, OF-S³ finds the panorama stations, reads each view (semantic classes, central building, view decision, truncated top and foot) and composes the wall at a known scale, with a reliability grade and a full run record.</p><p>Software of the MSc thesis in Building and Architectural Engineering, Politecnico di Milano, 2026: <i>Scalable, Automatic Methodology for Facade Orthophotos from Street-Level Imagery: OF-S³, Computer Vision Pipeline for Building Renovation Data &amp; Urban Energy Modelling</i>. Model weights: https://huggingface.co/TommasoAiello13/ofs3-weights (CC BY-NC 4.0).</p>",
+  "license": "polyform-noncommercial-1.0.0",
+  "access_right": "open",
+  "keywords": [
+    "facade orthophoto",
+    "street-level imagery",
+    "semantic segmentation",
+    "computer vision",
+    "Street View",
+    "urban building energy modelling",
+    "building renovation",
+    "building facades"
+  ]
+}

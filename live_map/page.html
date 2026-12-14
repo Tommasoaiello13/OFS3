@@ -1,0 +1,2019 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAF/ElEQVR4nL1WeWwUVRh/18zsHN3ZbbuzLW1pS6UHPaCU0oIQRJBwVlKuEKMRgyEx/qFRo0YTIhqPmBDuaKJi9C80mGBAYxC5WijlKmcD1XBYQFqOXnu0O+8982bKdorwZ/0ymd2Z73vfb77r9x7knIORFDSi3gEAxP3hTiDwcVb8MVHCR69wXUFHC0c6RYQxjhA8fPzs3oYTuupjHjxOmc9vTE0zzu/YiX0+zjwqADBgxSuX7//rJrAT3lAQhJFY/Jlpk6ZXVzDGiZubWx13m8+0mikGpTRpymxqpKcWZAcv7j1ADIMz5gUgnAamTT95sQ3093sBMMbdvX1lhflu5gdrIElE11RdVajHC7OppiqSLKtmCtH0hwEAk2RJVxWA4TAAhGxKJYk8XGQmhDNPHtxHzjmjgzovAONCJ+wZ97YHBMJVsrT/V5s6wh9cSeFO//JHKZzrEZqkcjgAQohIMiEy9NYAUCIrqqLIEBGEHgIgHKg+H5FkwIYNBBauEggN5gZSyhCC51ovn2w5L0uSt00B4JKihGTSdf1viLE7biLvzh8IQCA/r6Mv6lRvaBWCcCCRqJpQVl5SKNrUnbv7dzuvtLWmp6VRlmxTCACPRCKtjGNZTq6XCFFVH2OcMtrbfEzGWJIlRZaTVcUI37l7d0xOGIBCALiYZM45hJBxfv7CRSy+1G0FTiRSXDh2eH5BpLe39XKbqqq6puXl5QIAunt6rly9LkuSwICAUlpWOg5B4VmwBeecUtGGLWfPZRWU5BVV5BaVjxk3IS0r/8WXX0kk7IGBAdumtm3blHLOu/r659YtTRuVP7Zs4qnTZ2xKDzU0ZuQW5hePzysqzyuqyCooaTl7jjFGHXtRCuhI2LIywpaua2ZKSophmH7/6lUvEIKRECgiY3bbsd33L+3//uttlRMr+/r6NmzZBgGYWltTW1NNCDZNU9e1jLAVtizX57A58KcYuqbbtg0gjEQiJcVFNdVV4hMQghAMxHp/+rB+1yfLd6ytO7791Y2ffpCZOWrvHwd27f4FYzx75oxYLA4BsG1b13R/ijFUczcCAICqqqbpt22KEIrH44vrFhBCKKUQgFudXSd+++76md+1QNifnnV63w9GpG3r5o0IgvWbtkZjsboF88RaKsQ0/aqqJt0ORsCcgqQGg4yJdFtWqG7+vEEjCG/fuRftuYeQ03Kcy4rvVvu12qqKzz9e13Lm3LYvvsrJyZ5YOT4ai3HOU4NBt2WGIhDd7cxXeloqAKAvEpn11AzLCrEHQ9fcdHTALM4uGBfr7eqP9vhDo0um1VNKV65Y/v47b362fuPtjs6Vy5YkEgnGuOskSVzDuCgUSqeUyZK0bMlid1xd6fjn5kebvq1Zsz1r7ITU7KJl6/b4rdEIQkrp22+8tnDenNffenfO7KezMjPj8bhlhYBHhgFkhK1INDK+oryqcgLnHD8Y90g0dqv9aiCr2MorD+WWBUc9QakNnfZijH2xeUNHZ+e+A4fqFy/q7unJCIcfCxBKTx8YSNQ/u8hd6daAMXb12vWVK5b7Vdzb08VognM2uN86d0WRv/lyy44fd1aUlRqGEQwGHgkgTC3LGlswZu6cWS79uS4QQoqiPLdiqdgmMXamZuizEEKUstE5OWtWv9R66XJ1VWUoPS3pcIhNXTa83Pbn5OqqgGkyxhBC7qwfbGgMW6HS0lJh9iBpXsEYUUonT5qoqWrj0ab2Gze95w0BYNs2hLDx6LH31q6TFaXhSNOUmup4f79ESFPziedXrVF8ysL5c6bW1oopwdilFi/tultYNBY93XL2xKmWzIyM2smTbNsmhAgA9x4wTcMwGGPBYAA7Il4GzEBABBQwTYyxpmCMUVLrCUI8aprm8/kghK7xYG445/sPHv55z68B02w4chQ43CLOFoKtAcb4SNMx5+Vkylj7hUYAQHbpk4NM6RWP8bSpU7q6u+sWzJs5Y7oAuN3R0X7jpkSIpmmiKSPRoU2cA10feikpOgAg0R/5byW8xtFoNGHb2VmjBOuN+MkOuAfTEYBxGXvEI/gXvJvuZq1wYRAAAAAASUVORK5CYII=">
+<title>Live map</title>
+<link rel="stylesheet" href="__LEAFLET__/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.1/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Base tokens. The published palette below overrides them; the accent marks state and the current stage only. */
+:root {
+  --bg: oklch(98.6% 0.002 250); --card: oklch(100% 0 0); --soft: oklch(96.4% 0.004 255); --line: oklch(91.5% 0.006 255);
+  --ink: oklch(24% 0.02 255); --mute: oklch(46% 0.02 255); --faint: oklch(72% 0.012 255);
+  --accent: oklch(42% 0.085 220); --accent-soft: oklch(94.5% 0.025 215); --warn: oklch(46% 0.15 30);
+  --shadow: 0 1px 2px oklch(20% 0.02 255 / .10), 0 8px 24px oklch(20% 0.02 255 / .10);
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --t0: 12px; --t1: 14px; --t2: 17px; --t3: 22px; --t4: 28px;
+  --r1: 6px; --r2: 12px; --fast: 150ms; --slow: 250ms;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; font: 400 var(--t1)/1.45 var(--sans); color: var(--ink); background: var(--bg); }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+#map { position: absolute; inset: 0; background: var(--soft); }
+.card { position: absolute; z-index: 1000; background: var(--card); border-radius: var(--r2); box-shadow: var(--shadow); }
+h2 { font-size: var(--t0); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); margin: 0 0 6px; }
+.btn { font-size: var(--t1); font-weight: 500; border: 0; background: var(--soft); color: var(--ink); padding: 6px 12px; border-radius: var(--r1); cursor: pointer; transition: background var(--fast), color var(--fast); display: inline-block; }
+.btn:hover { background: var(--line); }
+.btn.on, .btn[aria-expanded="true"] { background: var(--accent); color: oklch(100% 0 0); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.sr:focus-visible + label { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mono { font-family: var(--mono); }
+
+#tools { position: absolute; z-index: 1000; top: 16px; left: 62px; display: flex; gap: 8px; align-items: center; }
+#tools .card { position: static; }
+.seg { display: inline-flex; padding: 3px; gap: 2px; }
+.seg button { border: 0; background: transparent; padding: 4px 12px; border-radius: var(--r1); cursor: pointer; color: var(--mute); font-weight: 500; transition: background var(--fast), color var(--fast); }
+.seg button.on { background: var(--ink); color: oklch(100% 0 0); }
+#addt { box-shadow: var(--shadow); background: var(--card); }
+#addt[aria-expanded="true"] { background: var(--accent); }
+#input { top: 64px; left: 56px; width: 340px; padding: 12px 14px; max-height: calc(100vh - 190px); overflow-y: auto; }
+#input[hidden] { display: none; }
+#input textarea { width: 100%; height: 74px; font: 400 var(--t1)/1.35 var(--mono); border: 1px solid var(--line); border-radius: var(--r1); padding: 6px 8px; resize: vertical; background: var(--bg); color: var(--ink); }
+#input .row { display: flex; gap: 8px; align-items: center; margin-top: 8px; flex-wrap: wrap; }
+#cmd { display: none; margin-top: 8px; padding: 8px; background: var(--soft); border-radius: var(--r1); font: 400 var(--t0)/1.4 var(--mono); word-break: break-all; user-select: all; }
+#rej { margin: 6px 0 0; padding-left: 18px; font-size: var(--t0); color: var(--warn); }
+#note { font-size: var(--t0); color: var(--mute); margin: 6px 0 0; }
+
+#legend { left: 16px; bottom: 84px; padding: 6px 8px 6px 12px; display: flex; gap: 12px; align-items: center; font-size: var(--t0); max-width: calc(100vw - clamp(340px, 32vw, 480px) - 32px); }
+#legend .legwrap { display: grid; grid-template-columns: 1fr; min-width: 0; transition: grid-template-columns var(--slow); }
+#legend .items { display: flex; gap: 14px; align-items: center; white-space: nowrap; overflow: hidden; min-width: 0; }
+#legend.collapsed .legwrap { grid-template-columns: 0fr; display: none; }
+#legend.collapsed { gap: 0; padding-left: 8px; }
+#legend .lg { display: inline-flex; align-items: center; gap: 6px; }
+#legend .lg b { font-weight: 600; }
+#legend button { padding: 2px 10px; font-size: var(--t0); flex: none; }
+.dot { width: 11px; height: 11px; border-radius: 50%; box-shadow: 0 0 0 2px oklch(100% 0 0), 0 0 0 3px oklch(40% 0 0 / .25); flex: none; display: inline-block; }
+.ln { width: 20px; height: 0; border-top: 4px solid var(--ink); display: inline-block; }
+
+#scrub { left: 16px; right: calc(clamp(340px, 32vw, 480px) + 32px); bottom: 16px; padding: 8px 12px; display: flex; align-items: center; gap: 10px; }
+#scrub input[type=range] { flex: 1; min-width: 80px; accent-color: var(--accent); height: 20px; }
+#scrub .pos { font: 400 var(--t0) var(--mono); color: var(--mute); min-width: 64px; text-align: right; }
+#scrub .btn { padding: 4px 12px; }
+
+#side { top: 16px; right: 16px; bottom: 16px; width: clamp(340px, 32vw, 480px); max-width: calc(100vw - 32px); overflow-y: auto; overscroll-behavior: contain; }
+#bar { padding: 12px 16px 8px; position: sticky; top: 0; z-index: 2; background: var(--card); }
+#bar .top { display: flex; align-items: center; gap: 8px; font-size: var(--t0); color: var(--mute); }
+#live { width: 10px; height: 10px; border-radius: 50%; background: var(--faint); display: inline-block; transition: background var(--fast); }
+#live.ok { background: var(--accent); }
+#prog { margin-left: auto; font-weight: 600; color: var(--ink); }
+#chips { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+#chips button { font-size: var(--t0); font-weight: 600; padding: 3px 10px 3px 8px; border-radius: var(--r1); border: 0; background: var(--soft); cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: background var(--fast), color var(--fast); }
+#chips button i { width: 8px; height: 8px; border-radius: 50%; }
+#chips button.on { background: var(--ink); color: oklch(100% 0 0); }
+#detail { padding: 4px 16px 12px; border-bottom: 1px solid var(--line); }
+#tlbox { padding: 10px 16px 12px; }
+#tlhead { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+#tlhead h2 { margin: 0; }
+#flt { display: none; }
+.empty { color: var(--mute); text-align: center; margin: 14px 0; }
+
+.stages { list-style: none; margin: 8px 0 12px; padding: 0; display: flex; }
+.stages li { flex: 1; min-width: 0; }
+.stages button { width: 100%; border: 0; background: transparent; cursor: pointer; padding: 4px 2px 6px; display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: var(--t0); line-height: 1.25; color: var(--mute); border-radius: var(--r1); transition: color var(--fast), background var(--fast); text-align: center; }
+.stages button:hover { background: var(--soft); }
+.stages button[aria-pressed="true"] { background: var(--accent-soft); color: var(--ink); }
+.stages i { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--faint); background: var(--card); transition: background var(--slow), border-color var(--slow); position: relative; }
+.stages .done i { background: var(--accent); border-color: var(--accent); }
+.stages .done { color: var(--ink); }
+.stages .cur { color: var(--ink); font-weight: 600; }
+.stages .cur i { background: var(--card); border-color: var(--accent); }
+.stages .cur i::after { content: ""; position: absolute; inset: 2px; border-radius: 50%; background: var(--accent); animation: pulse 1.8s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+
+.head { display: flex; align-items: center; gap: 10px; margin: 8px 0 0; }
+.head h1 { font-size: var(--t3); line-height: 1.2; margin: 0; font-weight: 600; }
+.badge { color: oklch(100% 0 0); font-weight: 600; font-size: var(--t1); padding: 2px 10px; border-radius: var(--r1); }
+.sub { color: var(--mute); font-size: var(--t1); margin-left: auto; text-align: right; }
+.say { font-size: var(--t2); line-height: 1.35; margin: 4px 0 12px; }
+.ortho { display: block; border-radius: var(--r2); overflow: hidden; background: var(--soft); }
+.ortho img { display: block; width: 100%; }
+.ortho img:not([src]) { display: none; }
+.ortho.wait { min-height: 120px; display: flex; align-items: center; justify-content: center; }
+.ortho .imgnote { text-decoration: none; font: 400 var(--t0) var(--sans, inherit); color: var(--mute); padding: 16px; text-align: center; }
+.ortho img[src] + .imgnote { display: none; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 10px 0 12px; }
+.stat { background: var(--soft); border-radius: var(--r2); padding: 8px 10px; }
+.stat b { display: block; font-size: var(--t2); font-weight: 600; } .stat span { color: var(--mute); font-size: var(--t0); }
+.stat b.pt { font: 500 var(--t1) var(--mono); white-space: nowrap; }
+.stat b.big { font-size: var(--t4); line-height: 1.1; }
+.st { border-top: 1px solid var(--line); font-size: var(--t1); transition: background var(--fast); }
+.st summary { display: grid; grid-template-columns: 110px 1fr; gap: 8px; align-items: center; padding: 6px 0; cursor: pointer; list-style: none; }
+.st summary::-webkit-details-marker { display: none; }
+.st .code { font-weight: 600; display: flex; align-items: center; gap: 6px; }
+.st.hl { background: var(--accent-soft); }
+.st .more { padding: 0 0 8px 116px; color: var(--mute); font: 400 var(--t0)/1.5 var(--mono); }
+
+.ev { display: grid; grid-template-columns: 70px 1fr; gap: 8px; padding: 6px 4px; border-top: 1px solid var(--line); border-radius: var(--r1); }
+.ev .t { color: var(--mute); font: 400 var(--t0)/1.5 var(--mono); }
+.ev .t small { display: block; font-size: var(--t0); }
+.ev .s { border: 0; background: transparent; text-align: left; padding: 0; cursor: pointer; font-size: var(--t1); line-height: 1.4; display: block; width: 100%; }
+.ev .s:hover { text-decoration: underline; text-decoration-color: var(--faint); }
+.ev .x { font: 500 var(--t0) var(--mono); background: var(--soft); border-radius: var(--r1); padding: 0 6px; margin-left: 6px; }
+.ev.edge .s { font-weight: 600; }
+.ev.cur { background: var(--accent-soft); }
+.ev details { margin-top: 2px; }
+.ev summary { font-size: var(--t0); color: var(--mute); cursor: pointer; }
+.ev dl { margin: 6px 0 0; display: grid; grid-template-columns: 64px 1fr; gap: 2px 8px; font: 400 var(--t0)/1.45 var(--mono); }
+.ev dt { color: var(--mute); } .ev dd { margin: 0; word-break: break-all; white-space: pre-wrap; }
+.ev.new { animation: slidein var(--slow) ease-out; }
+@keyframes slidein { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+.fadein { animation: fadein 200ms ease-out; }
+@keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+.noanim .fadein, .noanim .ev.new { animation: none; }
+
+.muted { filter: saturate(.45) contrast(.94) brightness(1.05); }
+.leaflet-tooltip.tgt { font-weight: 600; font-size: var(--t1); padding: 1px 8px; border-radius: var(--r1); border: 0; box-shadow: 0 1px 4px oklch(20% 0.02 255 / .25); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+/* From 1000 px the panel is a column: header, stage bar and detail card stay put, only the steps list scrolls. */
+@media (min-width: 1000px) {
+  #side { display: flex; flex-direction: column; overflow: hidden; }
+  #bar { flex: none; }
+  #detail { flex: 0 1 auto; min-height: 0; max-height: 74%; overflow: hidden auto; overscroll-behavior: contain; }
+  #tlbox { flex: 1 1 0; min-height: 150px; display: flex; flex-direction: column; }
+  #tlhead { flex: none; }
+  #tl { flex: 1 1 auto; min-height: 0; overflow: hidden auto; overscroll-behavior: contain; }
+}
+/* Wide but short windows: the whole panel scrolls, so no station row is ever cut by an inner box. */
+@media (min-width: 1000px) and (max-height: 820px) {
+  #side { display: block; overflow-y: auto; }
+  /* The panel scrolls as one: the case bar and the "now" strip stay pinned at its top. */
+  #bar { position: sticky; top: 0; z-index: 2; background: var(--card); }
+  #detail { max-height: none; overflow: visible; }
+  #tlbox { display: block; min-height: 0; }
+  #tl { overflow: visible; }
+}
+/* Below 1000 px the panel is a bottom sheet (45 % of the height); the map, the tools, the legend and the scrubber stay above it.
+   pad() in the script uses the same 45 %. */
+@media (max-width: 999px) {
+  #side { top: auto; left: 8px; right: 8px; bottom: 24px; width: auto; max-width: none; height: 45vh; }
+  #input { left: 56px; width: min(340px, calc(100vw - 64px)); max-height: calc(55vh - 80px); }
+  #legend { left: 8px; bottom: calc(45vh + 84px); max-width: calc(100vw - 16px); }
+  #scrub { left: 8px; right: 8px; bottom: calc(45vh + 32px); }
+  .stages button { font-size: var(--t0); }
+}
+
+/* Published palette, the one of the thesis figures (ink #2B3238, ink_soft #55606A, grey_line #7C8791, grey_fill #C9CFD3, band #F1F3F4, bordeaux #7B2D3B). */
+:root { --bg:#fff; --card:#fff; --soft:#F1F3F4; --line:#C9CFD3; --ink:#2B3238; --mute:#55606A; --faint:#7C8791;
+  --accent:#7B2D3B; --accent-soft:#F1F3F4; --warn:#7B2D3B; --shadow:none; --r1:0; --r2:0;
+  --sans:'Segoe UI', 'IBM Plex Sans', Arial, sans-serif; --serif:'Times New Roman', Times, serif; }
+body, button { font-variant-numeric: tabular-nums; }
+.card { border: 1px solid #7C8791; box-shadow: none; }
+h2 { font-family: var(--sans); letter-spacing: .08em; color: #55606A; }
+.head h1, .say, .ev .s { font-family: var(--serif); }
+.head h1 { font-size: 28px; font-weight: 700; }
+.say { font-size: 19px; }
+.ev .s { font-size: 15px; }
+.ev.edge .s { font-weight: 700; }
+.ev.tech .s, .say.tech { font: 400 12px/1.4 var(--sans); color: #55606A; }
+.ev .t, .pos, .st .more, .ev dl, .stat b { font-family: var(--sans); }
+.stat { background: #F1F3F4; border: 0; border-top: 2px solid #2B3238; }
+.stat b { font-size: 20px; font-family: var(--serif); }
+.stat b.big { font-size: 30px; }
+.badge { background: #fff; color: #2B3238; border: 1px solid #2B3238; display: inline-flex; align-items: center; gap: 6px; font: 400 17px var(--serif); padding: 2px 10px; }
+.badge small { font: 400 11px var(--sans); color: #55606A; }
+.sub { font-family: var(--serif); font-style: italic; color: #55606A; }
+.ortho { border: 1px solid #7B2D3B; outline: 1px solid #fff; outline-offset: -4px; }
+.orthobox.wait { min-height: 120px; display: flex; align-items: center; justify-content: center; background: #F1F3F4; }
+.orthobox.wait .ortho { display: none; }
+.orthobox .imgnote { font: 400 12px var(--sans); color: #55606A; padding: 16px; text-align: center; }
+.orthobox .imgnote a { color: #7B2D3B; text-decoration: underline; }
+.credit { font: 400 11px var(--sans); color: #55606A; margin: 2px 0 6px; }
+/* Mask layers over the orthophoto: same pixel size as the image, stacked in the order they are listed. */
+.ortho { position: relative; }
+.ortho img.lay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.layers { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; }
+.layers .btn { font: 400 13px var(--sans); padding: 4px 10px; cursor: pointer; }
+.laykeys { display: flex; flex-wrap: wrap; gap: 4px 14px; font: 400 12px var(--sans); color: #55606A; margin-bottom: 8px; }
+.laykeys .key { display: inline-flex; align-items: center; gap: 6px; }
+.laykeys i { width: 12px; height: 12px; display: inline-block; border: 1px solid #2B3238; }
+.btn, .seg button { border-radius: 0; }
+.seg button.on { background: #2B3238; color: #fff; }
+.btn.on, .btn[aria-expanded="true"], #addt[aria-expanded="true"] { background: #7B2D3B; color: #fff; }
+#chips button { background: #F1F3F4; border: 1px solid #C9CFD3; }
+#chips button.on { background: #fff; color: #2B3238; box-shadow: inset 0 0 0 2px #2B3238; }
+#chips button .shp { flex: none; }
+#live.ok { background: #7B2D3B; }
+.stages { background: #F1F3F4; padding: 6px 8px 4px; margin: 10px 0 12px; }
+.stages button { align-items: flex-start; text-align: left; padding: 4px 4px 6px 0; font-family: var(--sans); color: #55606A; font-weight: 400; gap: 4px; flex-direction: column-reverse; }
+.stages button:hover, .stages button[aria-pressed="true"] { background: transparent; }
+.stages button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: 3px; }
+.stages i { width: 100%; height: 3px; border: 0; border-radius: 0; background: #C9CFD3; }
+.stages .done { color: #2B3238; font-weight: 700; } .stages .done i { background: #2B3238; border: 0; }
+.stages .cur { color: #7B2D3B; font-weight: 700; } .stages .cur i { background: #7B2D3B; border: 0; animation: pulse 1.8s ease-in-out infinite; }
+.stages .cur i::after { display: none; }
+.ev.cur, .st.hl { background: #EFE4E6; }
+#scrub input[type=range] { accent-color: #7B2D3B; }
+.muted { filter: grayscale(1) contrast(.78) brightness(1.14); }
+.leaflet-container { background: #F1F3F4; }
+#legend .lg { font-family: var(--sans); }
+.dot { box-shadow: 0 0 0 1.5px #2B3238; }
+.leaflet-bottom.leaflet-left { margin: 0 0 128px 16px; }
+.leaflet-bottom.leaflet-left .leaflet-control-scale { margin-left: 0; }
+#legend .items { flex-wrap: wrap; white-space: normal; row-gap: 4px; overflow: visible; }
+#legend .lg { white-space: nowrap; }
+#legend .legwrap { overflow: hidden; }
+#legend button { min-height: 32px; }
+#scrub input[type=range] { height: 32px; }
+.ev .s { min-height: 32px; padding: 5px 0; }
+.ev summary { padding: 4px 0; }
+.st summary { min-height: 32px; }
+.ortho:focus-visible { outline: 3px solid #7B2D3B; outline-offset: 2px; }
+.leaflet-control-scale-line { font-family: var(--sans); color: #2B3238; border-color: #2B3238; background: rgba(255,255,255,.85); }
+@media (max-width: 999px) { .leaflet-bottom.leaflet-left { margin-left: 8px; } #legend { bottom: calc(45vh + 100px); } }
+@media (pointer: coarse), (max-width: 999px) {
+  #scrub input[type=range], #legend button, .btn, .seg button, .stages button, #chips button, .ev .s, .st summary { min-height: 44px; }
+  #scrub { padding-top: 4px; padding-bottom: 4px; }
+}
+@media (max-width: 560px) {
+  .stages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px 8px; }
+  .stages li { min-width: 0; }
+}
+
+/* Visual style: one sans-serif family, sentence-case labels,
+   one summary sentence in place of the tile row, the stage strip as one line of words, technical steps folded away.
+   Contrast: ink #2B3238 and ink_soft #55606A on white are above 4.5:1; bordeaux #7B2D3B on white is above 7:1. */
+body, button, textarea, input, .head h1, h2, .say, .ev .s, .sub, .badge, .lead, .st, .tlog { font-family: var(--sans); }
+h2 { text-transform: none; letter-spacing: 0; font-size: 14px; font-weight: 600; color: #2B3238; margin: 12px 0 6px; }
+#tlhead h2 { margin: 0; }
+.head { margin: 6px 0 0; }
+.head h1 { font-size: 22px; font-weight: 600; }
+.lead { font-size: 16px; line-height: 1.5; margin: 8px 0 4px; color: #2B3238; }
+.lead .shp { margin-right: 6px; }
+.stages { display: flex; flex-wrap: nowrap; gap: 0; background: transparent; padding: 0; margin: 8px 0 10px; list-style: none; font-size: 13px; }
+.stages li { flex: 0 0 auto; min-width: 0; display: flex; align-items: center; }
+.stages li + li::before { content: '\203A' / ''; color: #7C8791; margin: 0 7px; }
+.stages button { flex-direction: row; align-items: center; padding: 2px 0; min-height: 32px; background: none; border: 0; color: #55606A; font-weight: 400; text-decoration: none; }
+.stages i { display: none; }
+.stages .done { color: #2B3238; font-weight: 400; }
+.stages .cur { color: #7B2D3B; font-weight: 700; }
+.stages button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: 3px; }
+.ev.tech .s, .say.tech { font-family: var(--sans); }
+.ev .t { color: #55606A; }
+.tlog { border-top: 1px solid #C9CFD3; margin-top: 8px; }
+.tlog > summary { padding: 8px 4px; min-height: 32px; cursor: pointer; color: #55606A; font-size: 13px; }
+.leaflet-tooltip.asm { font: 600 12px var(--sans); color: #2B3238; background: #fff; border: 1px solid #7C8791; border-radius: 0; box-shadow: none; padding: 2px 6px; }
+.leaflet-tooltip.asm::before { display: none; }
+#legend .sw { display: inline-block; width: 16px; height: 6px; border: 1px solid #2B3238; background: #B5707C; }
+#legend .tick { display: inline-block; width: 16px; border-top: 2.2px solid #2B3238; border-radius: 2px; }
+.ovm { background: none; border: 0; }
+#legend .los { display: inline-block; width: 16px; border-top: 2px solid #2B3238; }
+@media (pointer: coarse), (max-width: 999px) { .stages button { min-height: 44px; } }
+@media (max-width: 560px) { .stages { display: flex; font-size: 12px; } .stages li + li::before { margin: 0 4px; } }
+/* Film: the work of the run, stage by stage, as the events arrive (follow). */
+.film h3 { font: 600 13px var(--sans); color: #2B3238; margin: 14px 0 4px; display: flex; gap: 8px; align-items: baseline; }
+.film h3 span { font-weight: 400; color: #55606A; }
+.film p { font: 400 13px/1.45 var(--sans); color: #2B3238; margin: 2px 0 6px; }
+.film .strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.film .strip.one { grid-template-columns: 1fr; }
+.film figure { margin: 0; }
+.film figure a { display: block; background: #F1F3F4; }
+.film figure img { display: block; width: 100%; aspect-ratio: auto; }
+.film figcaption { font: 400 11px/1.3 var(--sans); color: #55606A; padding: 2px 0 4px; }
+.film .row3 { font: 600 12px var(--sans); color: #55606A; margin: 6px 0 2px; }
+.film table { width: 100%; border-collapse: collapse; font: 400 12px/1.4 var(--sans); }
+.film td { border-top: 1px solid #E3E6E8; padding: 3px 4px; }
+.film td.r { text-align: right; font-variant-numeric: tabular-nums; }
+.film .key { display: inline-flex; align-items: center; gap: 4px; margin-right: 10px; font: 400 11px var(--sans); color: #55606A; }
+.film .key i { width: 10px; height: 10px; display: inline-block; }
+/* Wall band lines over the main masks (grid decision), at the row of each elevation on the centre column. */
+.film figure .pic { position: relative; }
+#est p.warn { border: 1px solid #E69F00; background: #FBF3E0; padding: 6px 8px; }
+/* One error box for every failure (live_map/errors.py CATALOGUE): title, cause, what to do, details folded. */
+.errbox { border: 1px solid #C0392B; border-left-width: 4px; background: #FBEDEB; padding: 6px 8px; margin: 6px 0; font: 400 12px var(--sans); color: #2B2B2B; }
+.errbox > b { display: block; color: #8E2A1F; margin-bottom: 2px; }
+.errbox p { margin: 3px 0; }
+.errbox details { margin-top: 4px; }
+.errbox summary { cursor: pointer; color: #55606A; }
+.errbox pre { white-space: pre-wrap; word-break: break-word; max-height: 160px; overflow: auto; margin: 4px 0 0; font-size: 12px; }
+#down { position: fixed; left: 50%; top: 12px; transform: translateX(-50%); z-index: 2000; max-width: 520px; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+.film figure .pic img.ov { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
+.film figure .bl { position: absolute; left: 0; right: 0; border-top: 2px dashed #7B2D3B; pointer-events: none; }
+.film figure .bl b { position: absolute; right: 2px; top: -15px; font: 600 10px var(--sans); color: #7B2D3B; background: rgba(255,255,255,.85); padding: 0 2px; }
+/* View check: one card per view, probabilities as bars with the threshold as a tick. */
+.film .vc { border: 1px solid #E3E6E8; padding: 6px 8px; margin: 6px 0; }
+.film .vc .act { font: 600 13px var(--sans); margin: 0 0 4px; }
+.film .vc details summary { font: 400 12px var(--sans); color: #55606A; cursor: pointer; margin-top: 2px; }
+#how { font: 400 13px/1.4 var(--sans); color: #2B3238; padding: 6px 0 2px; }
+#how summary { cursor: pointer; font-weight: 600; }
+#how ol { margin: 4px 0; padding-left: 20px; } #how p { margin: 2px 0 0; color: #55606A; }
+#now { flex: none; padding: 8px 16px; border-bottom: 1px solid var(--line); background: #F1F3F4; font: 400 13px/1.35 var(--sans); color: #2B3238; transition: background .6s; }
+#now b { font-weight: 600; } #now small { display: block; color: #55606A; font-size: 12px; }
+/* Pinned under the case bar wherever the whole panel scrolls (short windows, the phone bottom sheet). */
+#now { position: sticky; top: var(--barh, 64px); z-index: 2; }
+#now.flash { background: #F3E3B5; transition: none; }
+.film h3.fresh { background: #F3E3B5; transition: none; }
+.film h3 { transition: background 1.2s; }
+#follow { margin-left: auto; font-size: 12px; padding: 2px 8px; }
+.film .vc h4 { font: 600 12px var(--sans); margin: 0 0 4px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.film .chip { font: 600 11px var(--sans); padding: 1px 6px; border: 1px solid #2B3238; color: #2B3238; background: #fff; }
+.film .chip.bad { background: #7B2D3B; border-color: #7B2D3B; color: #fff; }
+.film .chip.ok { background: #E6EDE8; border-color: #4F6B58; color: #2F4A37; }
+.film .bar { display: grid; grid-template-columns: 112px 1fr 44px; gap: 6px; align-items: center; font: 400 11px var(--sans); color: #2B3238; margin: 2px 0; }
+.film .bar .tr { position: relative; height: 10px; background: #F1F3F4; }
+.film .bar .fl { position: absolute; left: 0; top: 0; bottom: 0; background: #55606A; }
+.film .bar .fl.neg { background: #B5707C; }
+.film .bar .tk { position: absolute; top: -3px; bottom: -3px; width: 2px; background: #7B2D3B; }
+.film .bar .mid { position: absolute; left: 50%; top: -2px; bottom: -2px; width: 1px; background: #9AA3AA; }
+.film .bar .v { text-align: right; font-variant-numeric: tabular-nums; }
+.film .vc .note { font: 400 11px/1.35 var(--sans); color: #55606A; margin: 3px 0 0; }
+#est { margin-top: 8px; font: 400 13px/1.45 var(--sans); }
+#selcmd { white-space: pre-wrap; }
+#selmode { margin: 0 0 6px; flex-wrap: wrap; }
+#sides { margin: 0 0 4px; }
+#selgap { font: 400 12px/1.4 var(--sans); color: #55606A; margin: 6px 0 0; }
+#selgap:empty { display: none; }
+#est .cmdbox, #selcmd { margin-top: 6px; padding: 8px; background: #F1F3F4; font: 400 11px/1.4 var(--mono); word-break: break-all; user-select: all; }
+#hint, #runnote { font: 400 12px/1.4 var(--sans); color: #55606A; margin: 0 0 6px; }
+#savedbox { margin: 6px 0; }
+#savedbox .hint { margin: 0 0 3px; }
+#saved { list-style: none; margin: 0; padding: 0; max-height: 150px; overflow: auto; }
+#saved li button { display: block; width: 100%; box-sizing: border-box; text-align: left; margin: 0 0 3px; font: 400 12px/1.35 var(--sans); }
+#est b { font-weight: 600; }
+#est pre { white-space: pre-wrap; font: 400 11px/1.35 var(--mono); background: #F1F3F4; padding: 6px; max-height: 140px; overflow: auto; }
+#legend .srch { display: inline-block; width: 12px; height: 12px; border-radius: 50%; border: 1px solid #2B3238; background: rgba(43, 50, 56, .08); }
+#legend .srch.no { border: 1px dashed #7B2D3B; background: none; }
+</style></head><body>
+<div id="map"></div>
+<div id="tools">
+  <div id="base" class="card seg"><button data-l="street">Map</button><button data-l="aerial">Aerial</button></div>
+  <button id="addt" class="btn" aria-expanded="false" aria-controls="input">Add targets</button>
+</div>
+<div id="input" class="card" hidden>
+  <h2>Targets</h2>
+  <div id="selmode" class="seg" role="group" aria-label="What to select"><button data-m="points" class="on">Points</button><button data-m="street">Street</button><button data-m="area">Area</button><button id="selclear" type="button">Clear</button></div>
+  <p id="hint">Click the map to add a point, or type one target per line.</p>
+  <div id="pointsbox"><textarea id="targets" placeholder="One target per line: lat,lon or an address" spellcheck="false"></textarea></div>
+  <div id="streetbox" hidden><div class="seg" id="sides" role="group" aria-label="Street side"><button data-s="left">Left</button><button data-s="right">Right</button><button data-s="both" class="on">Both</button></div></div>
+  <div id="areabox" hidden><input id="areaname" type="text" placeholder="Street or neighbourhood name, as the geocoder knows it" spellcheck="false" style="width:100%;box-sizing:border-box"></div>
+  <div id="selcmd" class="cmdbox" hidden></div>
+  <p id="selgap"></p>
+  <div id="savedbox" hidden><p class="hint"><b>Saved inputs</b> (newest first; click one to draw it and load it here)</p><ul id="saved"></ul></div>
+  <div class="row"><input type="file" id="csv" class="sr" accept=".csv,.txt"><label for="csv" class="btn" id="csvlab">Load CSV</label><button class="btn on" id="validate">Validate</button><button class="btn" id="estimate">Estimate cost (free)</button><button class="btn" id="runbtn">Run on owned frames</button></div>
+  <div id="runnote" class="hint"></div>
+  <ul id="rej"></ul>
+  <div id="cmd"></div>
+  <div id="note"></div>
+  <div id="est" aria-live="polite"></div>
+</div>
+<div id="legend" class="card"><div class="legwrap"><div class="items" id="legitems"></div></div><button class="btn" id="legtog" aria-expanded="true">Legend</button></div>
+<div id="scrub" class="card">
+  <button class="btn" id="play" aria-label="Play the events">Play</button>
+  <input type="range" id="slider" min="0" max="0" value="0" step="1" aria-label="Position in the events">
+  <span class="pos" id="pos">0 / 0</span>
+  <button class="btn" id="speed" aria-label="Playback speed">1x</button>
+  <button class="btn" id="golive" aria-label="Back to the newest event">Live</button>
+</div>
+<div id="side" class="card">
+  <div id="bar"><div class="top"><span id="live" title="waiting"></span><span id="mode"></span><span id="prog"></span></div><div id="chips"></div></div>
+  <div id="now" aria-live="polite"></div>
+  <div id="detail"><details id="how"><summary>How it works</summary><ol><li><b>Search</b>: free metadata calls find the Street View panoramas near the target.</li><li><b>Stations</b>: the panoramas facing the building are chosen (main, previous, next).</li><li><b>Views</b>: each frame is segmented, its buildings separated, and the view checked: kept, secondary or dropped.</li><li><b>Compose</b>: kept views are registered and warped onto the wall plane, then merged into the orthophoto.</li><li><b>Grade</b>: how much of the wall the orthophoto shows (PA almost all seen ... PD largely hidden).</li></ol><p>The panel below shows each of these as it happens, with the frames themselves only when the run was started with --map-film; the map shows where.</p></details><div id="dhead"><p class="empty">No case yet</p></div><div id="film" class="film"></div></div>
+  <div id="tlbox"><div id="tlhead"><h2>Steps, newest on top</h2><button class="btn" id="flt"></button></div><div id="tl"></div></div>
+</div>
+<script src="__LEAFLET__/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.1/dist/maplibre-gl.js" integrity="sha384-nXMl9YiLoSG5KBPTFgvxVuIqQQcqIvo0bFrvoEaGJC6r7IibIzF1S36Zbf/sKBtL" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.1.4/leaflet-maplibre-gl.js" integrity="sha384-tXYNKOHx4T02jMP7YYCtBxPIv1B5gaA5mcVPBzqMp6d7VzWzxJgI2aWF/nJLrQdS" crossorigin="anonymous"></script>
+<script>
+const C = __CONST__;
+// Grade colours of the published palette, applied once over the grades the server sends (report/web_map.py GRADE_COLOUR is left
+// as it is, so the per-run pages keep their own colours). Colour is never alone: each grade also has a shape (PA circle, PB square,
+// PC triangle, PD diamond).
+const INK = '#2B3238', GREY = '#7C8791';
+Object.assign(C.gradeColour, {PA: '#E6C9CE', PB: '#B5707C', PC: '#7B2D3B', PD: '#2B3238'});
+const SHAPE = {PA: '<circle cx="8" cy="8" r="6"/>', PB: '<rect x="2.5" y="2.5" width="11" height="11"/>', PC: '<polygon points="8,1.8 14.6,13.8 1.4,13.8"/>', PD: '<polygon points="8,1 15,8 8,15 1,8"/>'};
+// Grade PA is a pale fill on a pale basemap, so its outline is darker and heavier than the others to keep the circle from reading as hollow.
+const PA_STROKE = '#3A1019';
+const shapeStroke = g => (g === 'PA' ? PA_STROKE : INK);
+const shapeWidth = (g, w) => (g === 'PA' ? w * 1.6 : w);
+const shape = (g, size) => !SHAPE[g] ? '' : '<svg class="shp" width="' + size + '" height="' + size + '" viewBox="0 0 16 16" aria-hidden="true" fill="' + C.gradeColour[g] + '" stroke="' + shapeStroke(g) + '" stroke-width="' + shapeWidth(g, 1.4) + '" style="vertical-align:-2px;flex:none">' + SHAPE[g] + '</svg>';
+const gcol = p => (p && C.gradeColour[p.grade]) || (p && p.colour) || GREY;
+// Stations: bronze by the real role keys (server.py ROLE_WORDS), outer ones the same hue and smaller. Composed = filled, left out = hollow grey.
+const STN = {main: '#B07A3F', minus_t: '#6B3F1D', out_minus: '#6B3F1D', plus_t: '#E1BE8A', out_plus: '#E1BE8A',
+  out2_minus: '#6B3F1D', out3_minus: '#6B3F1D', out2_plus: '#E1BE8A', out3_plus: '#E1BE8A'};
+const stnFill = r => STN[r] || STN.main;
+const stnDot = s => (s.composed ? 'background:' + stnFill(s.role) + ';box-shadow:0 0 0 1.5px ' + INK : 'background:#fff;box-shadow:0 0 0 1.5px ' + GREY) + (/^out\d?_/.test(s.role) ? ';transform:scale(.75)' : '');
+const END =new URLSearchParams(location.search).get('end') === '1';
+const RM = window.matchMedia('(prefers-reduced-motion: reduce)');
+const calm = () => END || RM.matches;
+const MAX_ROWS = 500;
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const num = (v, unit, nd) => v == null ? '&ndash;' : (nd == null ? v : Number(v).toFixed(nd)) + (unit || '');
+const pct = v => v == null ? '&ndash;' : (100 * v).toFixed(1) + ' %';
+const $ = id => document.getElementById(id);
+if (END) document.body.classList.add('noanim');
+$('mode').textContent = '';         // set by renderScrub once the first events are in: modeLabel()
+
+// BEGIN pure
+// Everything between BEGIN pure and END pure touches no page element and no map: the step table, the stage list and
+// state(events, upto). The live poll, ?end=1, the play button and the slider all paint from state(EVENTS, cursor).
+// Steps that are bookkeeping, not a statement about the building: shown muted and small so the plain steps lead; state()
+// skips them when it picks the newest step of a case.
+const TECH = new Set(['memory', 'code', 'keep view']);
+const role =r => (C.role && C.role[r]) || r;
+const tilt = p => p == null ? '' : ' at tilt ' + p + '°';
+const rawText = v => { const s = (v !== null && typeof v === 'object') ? JSON.stringify(v) : String(v); return s.length > 60 ? s.slice(0, 60) + '…' : s; };
+
+// The stages of a run, in the order run/batch.py:run_paid takes them (each line below is a clock.step of that function).
+const STAGES = [
+  // stage: run/batch.py:1124
+  {id: 1, label: 'Find the street'},
+  // stage: run/batch.py:1124
+  // stage: run/batch.py:1161
+  // stage: run/batch.py:1136
+  // stage: run/batch.py:1142
+  // stage: run/batch.py:1145
+  // stage: run/batch.py:1199
+  {id: 2, label: 'Choose stations'},
+  // stage: run/batch.py:1154
+  // stage: run/batch.py:1162
+  // stage: run/batch.py:1134
+  // stage: run/batch.py:1139
+  // stage: run/batch.py:1143
+  // stage: run/batch.py:1159
+  {id: 3, label: 'Check the views'},
+  // stage: run/batch.py:1160
+  // stage: run/batch.py:1163
+  // stage: run/batch.py:1148
+  {id: 4, label: 'Look for the top'},
+  // (a re-aim step for turned frames is not part of this release)
+  // stage: run/batch.py:1164
+  {id: 5, label: 'Compose'},
+  // grade: report/web_map.py:104  (no note() step: the grade arrives with the case_end payload)
+  {id: 6, label: 'Grade'}
+];
+
+const nb = which => (ev, e, v) => {
+  const r = role(which);
+  if (v == null) return 'No panorama qualifies as the ' + r + ' neighbour.';
+  if (String(ev.source).indexOf('asked side') === 0) return 'Added the ' + r + ' neighbour from the next panorama outward, because the main building reaches that side.';
+  if ('replaces' in e) return 'Set the ' + r + ' neighbour from the panoramas already owned.';
+  return 'Chose the ' + r + ' neighbour station along the street.';
+};
+const SIDE_SAY = {
+  // values of run/principal.py:75-80
+  'whole': r => 'The building ends inside the view of the ' + r + ' station.',
+  'needs a station beyond': r => 'In the ' + r + ' view the main building, where the previous station puts it, still reaches the edge, so one more station further out is taken.',
+  'no instance at the axis': r => 'No building was found in the ' + r + ' view where the previous station puts the main building.',
+  'no station': r => 'No further station exists on that side.',
+  'separator silent': r => 'No building was told apart in the ' + r + ' view, so that side is not followed.',
+  'main not visible': r => 'The main building, shifted to where the ' + r + ' station sees it, falls outside that view, or no single building covers four tenths of it there, so that side is not followed and nothing more is bought there.'
+};
+const TOP_SAY = {
+  // verdicts of truncation/rule.py:53 and truncation/pitch_rule.py:45
+  'COMPLETE': (r, t) => 'The top of the building is fully in the ' + r + ' view' + t + '.',
+  'TRUNCATED': (r, t, up) => 'The top of the building is cut by the frame in the ' + r + ' view' + t + (up ? '; a higher view is taken.' : '.'),
+  'OCCLUDED': (r, t, up) => 'The facade is hidden by an obstacle in the ' + r + ' view' + t + (up ? '; a higher view is taken.' : '.'),
+  'NO_FACADE': (r, t) => 'No facade was found in the ' + r + ' view' + t + '.',
+  'TILE_NOT_AVAILABLE': (r, t) => 'The ' + r + ' view' + t + ' was not available.'
+};
+
+// One entry per step name that a note() call writes. Each "// note:" line is the file:line of a note() call that writes it.
+const STEPS = {
+  // note: run/select.py:183
+  'capture passes': {stage: 1, say: (ev, e, v) => (typeof ev.score === 'number') ? 'Found ' + ev.score + ' capture ' + (ev.score === 1 ? 'date' : 'dates') + ' of street panoramas around the address.' : 'Looked up the street panoramas around the address.'},
+  // note: run/select.py:164
+  'street estimate': {stage: 1, say: () => 'A panorama could not give the street direction; the next one is tried.'},
+  // note: run/street.py:163
+  'street point': {stage: 1, say: (ev, e) => e.status === 'OK' ? 'Point ' + e.point + ' along the street has a panorama' + (e.car ? '.' : ', not taken from a car.') : 'No panorama was found at point ' + e.point + ' along the street.'},
+  // note: run/street.py:213
+  'street duplicate': {stage: 1, say: (ev, e) => 'Building ' + ev.value + ' has the same main station as ' + e.kept + ', so it is dropped before any frame is bought.'},
+  // note: run/select.py:192
+  'heading': {stage: 1, say: (ev, e, v) => 'Measured the street direction and set the viewing heading' + (typeof v === 'number' ? ' to ' + v.toFixed(1) + '° from north.' : '.')},
+  // note: run/select.py:132
+  'select': {stage: 1, say: (ev, e, v) => v === 'NO_PANORAMA' ? 'No street panorama is within reach of the address, so the case is refused.'
+    : v === 'NOT_CAR' ? 'Only panoramas that are not from a car were found around the address, so the case is refused.'
+    : v === 'STREET_UNMEASURED' ? 'The street direction could not be measured from any panorama, so the case is refused.'
+    : 'The case was refused when the stations were chosen.'},
+  // note: run/walk.py:119
+  'survey': {stage: 1, say: (ev, e, v) => 'Surveyed the area: ' + v + ' street ' + (v === 1 ? 'side' : 'sides') + (e.panoramas != null ? ' from ' + e.panoramas + ' panoramas.' : '.')},
+  // note: run/batch.py:1092
+  'buildings': {stage: 1, say: (ev, e, v) => 'Read ' + v + ' ' + (v === 1 ? 'building' : 'buildings') + ' on the survey frames of one street side.'},
+  // note: run/batch.py:161
+  // note: run/select.py:214
+  'main station': {stage: 2, say: (ev, e) => ('replaces' in e) ? 'Replaced the main station by a panorama already owned that has the frames needed.' : 'Chose the main station: the panorama nearest to the target along the street.'},
+  // note: run/batch.py:176
+  // note: run/select.py:223
+  // note: run/batch.py:762
+  'plus_t': {stage: 2, say: nb('plus_t')},
+  // note: run/batch.py:176
+  // note: run/select.py:223
+  // note: run/batch.py:762
+  'minus_t': {stage: 2, say: nb('minus_t')},
+  // note: run/batch.py:168
+  'capture heading': {stage: 2, say: () => 'Used the heading of the frames already owned for this case.'},
+  // note: run/batch.py:183
+  'pitches': {stage: 2, say: () => 'Listed the camera tilts that the owned frames cover at the main station.'},
+  // note: run/batch.py:378
+  // note: run/batch.py:682
+  // note: run/batch.py:677
+  'move': {stage: 2, say: (ev, e, v) => ('refused' in e) ? 'The ' + role(e.role) + ' side gets no further station: ' + (e.refused === 'outer role' ? 'it is already the outer one.' : 'its outer place is already taken.') : ('was' in e) ? 'Added a station one panorama further out on the ' + role(e.role) + ' side; the near one stays.' : 'The main building runs into the outward edge of the ' + role(v) + ' view, so that station would move outward.'},
+  // note: run/batch.py:645
+  'frame': {stage: 2, say: (ev, e) => 'The ' + role(e.role) + ' view' + tilt(e.pitch) + ' was not supplied.'},
+  // note: run/batch.py:244
+  // note: run/batch.py:247
+  'keep view': {stage: 3, say: (ev, e, v) => v === null || v === undefined ? 'The classifier of the ' + role(e.role) + ' view is not installed, so the view was not judged; the run keeps it.' : 'A classifier judged the ' + role(e.role) + ' view as ' + (v ? 'usable' : 'not usable') + (typeof ev.score === 'number' ? ' (probability ' + ev.score + ')' : '') + '; this is only recorded, the run keeps the view.'},
+  // note: run/batch.py:374
+  'truncation': {stage: 4, say: (ev, e, v) => TOP_SAY[v] ? TOP_SAY[v](role(e.role), tilt(e.pitch), e.climb) : 'Checked the top of the building in the ' + role(e.role) + ' view' + tilt(e.pitch) + ': ' + rawText(v) + '.'},
+  // note: run/batch.py:660
+  'climb': {stage: 4, say: (ev, e, v) => 'The ' + role(e.role) + ' view' + tilt(e.from_pitch) + ' reads ' + (e.verdict === 'OCCLUDED' ? 'an obstacle above the top, so whether the top is in the frame is not known' : 'the top cut by the frame') + '; a view' + tilt(v) + ' is taken.'},
+  // note: run/batch.py:391
+  // note: run/batch.py:396
+  // note: run/batch.py:1063
+  'grid': {stage: 4, say: (ev, e, v) => v == null ? 'No building was read at the main station, so no frame grid could be planned.' : ('owned' in e) ? 'The facade images ask for a grid of ' + v + ' close-up frames (' + e.shared + ' already owned).' : 'Planned the grid of ' + v + ' close-up frames, bought in one purchase.'},
+  // note: run/batch.py:549
+  'code': {stage: 5, say: () => 'Recorded the version of the code that builds this case.'},
+  // note: run/batch.py:557
+  'depth bound': {stage: 5, say: (ev, e, v) => 'The wall read first lay too deep for this street, so the station is composed again with the wall kept within ' + (typeof v === 'number' ? (2.5 * v).toFixed(1) + ' m' : 'the street bound') + '.'},
+  // note: run/batch.py:527
+  'rung selection': {stage: 4, say: (ev, e, v) => 'The plane check chose a rung of the bay alias for ' + Object.keys(v || {}).length + ' side ' + (Object.keys(v || {}).length === 1 ? 'station' : 'stations') + ', and the case is composed on it.'},
+  // note: run/batch.py:568
+  // note: run/batch.py:595
+  // note: run/batch.py:581
+  'window top': {stage: 5, say: (ev, e, v) => v == null ? (String(ev.source).indexOf('no roof line') >= 0 ? 'A taller composition was built but the skyline reads no roof line on it, so the first one is kept.' : 'A taller composition was tried and failed, so the first one is kept.')
+    : 'The first image ended on wall at its top edge, so the image was built again reaching ' + v + '° up, inside the close-up frames already owned.'},
+  // note: run/batch.py:602
+  'skyline': {stage: 5, say: (ev, e, v) => v == null ? 'No cornice was found and the roof line under the sky could not be read, so the top is kept.'
+    : 'No cornice was found, so the image now starts just above the roof line read under the sky (row ' + v + ').'},
+  // note: run/batch.py:611
+  'composition': {stage: 5, say: () => 'The orthophoto could not be built for this case.'},
+  // note: run/batch.py:621
+  'memory': {stage: 5, say: (ev, e, v) => 'Released memory after the case; ' + v + ' MB still in use.'},
+  // note: run/batch.py:137
+  'stop': {stage: 0, say: (ev, e) => 'The case stopped before an orthophoto was built.' + stopWhy(e && e.reason)},
+  // note: run/select.py:73
+  'walk query': {stage: 2, say: (ev, e, v) => 'A street query ' + e.offset_m + ' m along the street, radius ' + ev.score + ' m, ' + (v == null ? 'found no panorama.' : 'found a panorama' + (e.date ? ' of ' + e.date : '') + '.')},
+  // note: run/batch.py:251
+  'occlusion height': {stage: 3, say: (ev, e, v) => 'Obstacles in the centre of the ' + role(e.role) + ' view reach the height class ' + v + (e.rule_on ? '.' : '; this is only recorded, the run does not act on it.')},
+  // note: run/batch.py:253
+  'MAIN_OCCLUDED': {stage: 3, say: () => 'Obstacles cover the upper and middle part of the main view; no other main station is tried, so the run keeps this one.'},
+  // note: run/batch.py:257
+  'view rule c1': {stage: 3, say: (ev, e, v) => 'The view rule judges the ' + role(e.role) + ' view ' + v + (e.full_override ? ' because obstacles cover it' : '') + (e.applied ? '.' : '; this is only recorded, the run does not act on it.')},
+  // note: run/batch.py:273
+  'view reject cause': {stage: 3, say: (ev, e, v) => 'The ' + role(e.role) + ' view was judged not usable; the likely cause is ' + rawText(v) + '.'},
+  // note: run/batch.py:749
+  // note: run/batch.py:773
+  'principal': {stage: 3, say: (ev, e, v) => v === 'unknown' ? 'The main building could not be told apart in the main view, so the standard neighbour rule is used.'
+    : (Array.isArray(v) && v.length === 0) ? 'The main building ends inside the main view; no side is followed.'
+    : Array.isArray(v) ? 'The main building reaches the ' + v.map(s => s === 'plus' ? 'left' : 'right').join(' and ') + ' edge of the main view, so the run follows it that way.'
+    : 'Looked at the main building in the main view.'},
+  // note: run/batch.py:795
+  // note: run/batch.py:864
+  // note: run/batch.py:940
+  // note: run/batch.py:979
+  // note: run/batch.py:1012
+  // note: run/batch.py:1019
+  // The reason is the source: batch.py:795 reads the principal building projected on the side frame (run/principal.py); :864 takes the side because
+  // the main view asked for it while the side view is silent; :940 and :979 lack a bought frame; :1012 lacks an owned frame; :1019 has no owned panorama outward.
+  'principal side': {stage: 3, say: (ev, e, v) => String(e.reason).indexOf('asked, not bought') === 0
+    ? 'The main building still reaches the outward edge of the last view on the ' + role(e.side === 'plus' ? 'plus_t' : 'minus_t') + ' side, but no owned panorama lies further out, so that side is not followed and nothing is bought.'
+    : String(e.reason).indexOf('pool not extended') === 0
+    ? 'The main building still reaches the outward edge of the ' + role(e.role) + ' view, but the search for a panorama further out failed (' + e.reason + '), so that side ends here, nothing more is bought on it, and the building is kept.'
+    : String(ev.source).indexOf('main frame asked the side') === 0
+    ? 'No building was told apart in the ' + role(e.role) + ' view, but the main view shows the building reaching that side, so one more station further out is taken.'
+    : v == null ? (ev.source === 'owned frames' ? 'The ' + role(e.role) + ' view at tilt 0 is not among the frames already owned, so that side could not be read.'
+      : 'The ' + role(e.role) + ' view at tilt 0 was not supplied, so that side could not be read.')
+    : SIDE_SAY[v] ? SIDE_SAY[v](role(e.role)) : 'Read the main building in the ' + role(e.role) + ' view: ' + rawText(v) + '.'}
+};
+
+// Steps written only by the earlier principal walk: re-aim, witnesses, frames saved (the principal walk
+// is now part of this package and its two steps moved into STEPS above).
+// Kept verbatim; their citations are lines of the earlier walk, not of
+// this package. Read as a fallback after STEPS, so a run made by the earlier walk is still told in plain words.
+const STEPS_NOT_IN_THIS_COPY = {
+  // note: run/batch.py:435
+  'frames saved': {stage: 2, say: () => 'Only one station qualifies, so the case stops before any frame is bought.'},
+  // note: run/batch.py:496
+  're-aim': {stage: 4, say: (ev, e) => 'Bought the side and outer views again, turned ' + e.yaw_deg + '° toward the main station.'},
+  // note: run/batch.py:493
+  're-aimed frame': {stage: 4, say: (ev, e) => 'The turned ' + role(e.role) + ' view' + tilt(e.pitch) + ' was not supplied.'},
+  // note: run/batch.py:487
+  're-aim skipped': {stage: 4, say: () => 'The frame cap was reached before the turned views: they were not bought, and the case is built from the straight views.'},
+  // note: run/batch.py:266
+  'witness tilt': {stage: 4, say: (ev, e, v) => 'Witness, not used by the run: the camera tilt on the main views reads ' + v + ' from ' + e.crops + ' crops.'},
+  // note: run/batch.py:275
+  // note: run/batch.py:290
+  'witness foot levelled': {stage: 4, say: (ev, e, v) => 'Witness, not used by the run: the foot line on the levelled main view' + (typeof v === 'number' ? ' at row ' + v.toFixed(0) + '.' : ' was not read (' + (e.rejection || e.outcome) + ').')},
+  // note: run/batch.py:298
+  'witness wall direction': {stage: 4, say: (ev, e, v) => 'Witness, not used by the run: the wall direction' + (typeof v === 'number' ? ' at ' + v.toFixed(1) + '° from the view axis.' : ' was not measured (' + e.rejection + ').')},
+  // note: run/batch.py:310
+  'witness record': {stage: 4, say: () => 'Witness, not used by the run: the case record was written.'},
+  // note: run/batch.py:220
+  'witness exception': {stage: 4, say: (ev, e) => 'Witness ' + e.witness + ' failed (' + e.error + '); the run went on without it.'},
+};
+
+const stepDef = step => STEPS[step] || STEPS_NOT_IN_THIS_COPY[step];
+const stageOf = step => stepDef(step) ? stepDef(step).stage : 0;
+// The first line of a step: one sentence. An unknown step is shown raw, never guessed.
+// Event kinds of follow (observe.py) -> the case field they fill (`one`: the newest replaces, else appended), the stage
+// they light (STAGES ids) and, for three of them, the line they leave in the timeline.
+const FILM_KINDS = {
+  query: {into: 'q', stage: 1},
+  pool: {into: 'pool', one: true, stage: 2, row: ev => { const k = (ev.candidates || []).length; return k + (k === 1 ? ' panorama' : ' panoramas') + ' found along the street'; }},
+  stations: {into: 'stn', one: true, stage: 2, row: ev => 'stations chosen: ' + Object.keys(ev.chosen || {}).map(role).join(', ')},
+  frame: {into: 'frames', stage: 3},
+  mask: {into: 'masks', stage: 3},
+  separation: {into: 'seps', stage: 3},
+  register: {into: 'regs', stage: 5},
+  warp: {into: 'warps', stage: 5},
+  merge: {into: 'merges', stage: 5, row: ev => 'views merged, composition ' + ev.composition},
+};
+// Decisions drawn per view in the film (view check cards): the classifier, the view rule, the occlusion bands, the likely
+// cause of a rejection, the top check, a move. Decisions drawn per case: the wall grid and the reasons of each composition.
+const VIEW_STEPS = new Set(['keep view', 'view rule c1', 'occlusion height', 'view reject cause', 'truncation', 'move']);
+const CASE_STEPS = new Set(['grid', 'window top', 'skyline', 'composition']);
+function plain(ev) {
+  const def = stepDef(ev.step);
+  if (!def) return {text: ev.step + ': ' + rawText(ev.value), known: false};
+  return {text: def.say(ev, ev.evidence || {}, ev.value), known: true};
+}
+
+// The whole picture after the first `upto` events: cases, stage lights, and the timeline rows (identical consecutive
+// steps folded into one row with a count). Pure: the same events and upto give the same answer.
+function state(events, upto) {
+  const n = Math.max(0, Math.min(upto, events.length));
+  const st = {upto: n, cases: {}, order: [], rows: [], active: null, ended: false, settings: null};
+  let fold = null;
+  for (let i = 0; i < n; i++) {
+    const ev = events[i], pos = i + 1;
+    if (ev.kind === 'settings') { st.settings = ev; continue; }
+    if (ev.kind === 'run_end') {
+      st.ended = true; fold = null;
+      st.rows.push({id: pos, pos, edge: 'Run finished', t: ev.t, stage: 0, case: ''});
+      continue;
+    }
+    let c = st.cases[ev.case];
+    if (!c) {
+      c = st.cases[ev.case] = {name: ev.case, point: null, n: 0, newest: null, stages: [false, false, false, false, false, false, false], cur: 0, payload: null, startPos: pos, endPos: 0,
+        q: [], pool: null, stn: null, frames: [], masks: [], seps: [], regs: [], warps: [], merges: [], views: [], steps: []};
+      st.order.push(ev.case);
+    }
+    st.active = ev.case;
+    // Kinds written only by follow (observe.py): what the run searched, chose, read and composed. They light the stage
+    // they belong to; three of them leave a line in the timeline, the rest are drawn on the map and in the film.
+    const film = FILM_KINDS[ev.kind];
+    if (film) {
+      c[film.into] = film.one ? ev : c[film.into].concat([ev]);
+      if (film.stage) { c.stages[film.stage] = true; if (film.stage > c.cur) c.cur = film.stage; }
+      if (film.row) { fold = null; st.rows.push({id: pos, pos, edge: 'Case ' + ev.case + ': ' + film.row(ev), t: ev.t, stage: film.stage, case: ev.case}); }
+      continue;
+    }
+    if (ev.kind === 'case_start') {
+      c.point = ev.point || null; c.startPos = pos; fold = null;
+      st.rows.push({id: pos, pos, edge: 'Case ' + ev.case + ' started', t: ev.t, stage: 0, case: ev.case});
+    } else if (ev.kind === 'decision') {
+      c.n += 1; if (!TECH.has(ev.step)) c.newest = ev;
+      if (VIEW_STEPS.has(ev.step)) c.views = c.views.concat([ev]);
+      if (CASE_STEPS.has(ev.step)) c.steps = c.steps.concat([ev]);
+      const sg = stageOf(ev.step);
+      if (sg) { c.stages[sg] = true; if (sg > c.cur) c.cur = sg; }
+      const key = JSON.stringify([ev.case, ev.step, ev.value, ev.source, ev.score, ev.evidence]);
+      if (fold && fold.key === key) { fold.count += 1; fold.pos = pos; fold.t = ev.t; }
+      else { fold = {id: pos, pos, key, ev, count: 1, t: ev.t, stage: sg, case: ev.case}; st.rows.push(fold); }
+    } else if (ev.kind === 'case_end') {
+      const p = ev.payload || {};
+      c.payload = p; c.endPos = pos; c.cur = 0; fold = null;
+      c.stages[6] = !!p.grade;
+      st.rows.push({id: pos, pos, edge: 'Case ' + ev.case + ' finished: ' + (p.grade ? 'grade ' + p.grade + ', ' + (p.grade_name || '') : 'no orthophoto'), t: ev.t, stage: 0, case: ev.case});
+    }
+  }
+  return st;
+}
+// The header words. ``replay``: the run had already ended when this page first read its events (a map
+// served after the fact, e.g. `show`); ``ended``: the state at the cursor holds run_end; ``runEnded``: run_end has been read.
+// A page that followed a run live says "Live run" until run_end arrives, then "Run ended", wherever the cursor is.
+function modeLabel(replay, ended, runEnded) {
+  if (replay) return ended ? 'Replay of a finished run, ended' : 'Replay of a finished run';
+  return runEnded ? 'Run ended' : 'Live run';
+}
+// END pure
+
+const map = L.map('map', {zoomControl: false, zoomSnap: 0.25}).setView([48.8566, 2.3522], 5);
+L.control.zoom({position: 'topleft'}).addTo(map);
+L.control.scale({position: 'bottomleft', metric: true, imperial: false}).addTo(map);
+// Map shapes are mouse targets only: the same facts are keyboard reachable in the panel, so Tab reaches the real controls first.
+map.on('layeradd', e => { const el = e.layer.getElement && e.layer.getElement(); if (el && el.tagName && el.tagName.toLowerCase() === 'path') el.setAttribute('tabindex', '-1'); });
+// Basemap: OpenFreeMap vector tiles with the "positron" style, rendered by MapLibre GL inside Leaflet
+// (maplibre-gl 5.24.1 and @maplibre/maplibre-gl-leaflet 0.1.4, pinned CDN versions).
+// Service terms: https://openfreemap.org (FAQ) and https://openfreemap.org/tos/ . The public instance is free, needs no registration,
+// API key or cookies, and sets no limit on views or requests; commercial use is allowed. Automated data collection is not allowed,
+// so style, tiles, glyphs and sprites are only fetched by the browser at runtime and are never stored or redistributed here.
+// Licences: OpenFreeMap code and styles MIT, OpenMapTiles design CC BY 4.0, map data OpenStreetMap (ODbL).
+// The attribution string below is the one the tile service publishes in its TileJSON ("attribution" field).
+const OFM_STYLE = 'https://tiles.openfreemap.org/styles/positron';
+const OFM_ATTRIBUTION = '<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">&copy; OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>';
+// Display palette applied over the service style at runtime (paint properties only): a very light map so that the case marks stand out.
+const MAP_PALETTE = {background: '#ffffff', building: '#f0f0f0', buildingEdge: '#e8e8e8', park: '#f6f6f6', landuse: '#f8f8f8', water: '#eaf2f8',
+  road: '#ffffff', roadCasing: '#e2e2e2', railway: '#e6e6e6', boundary: '#e6e6e6', text: '#4a4a4a', halo: '#ffffff'};
+// Road names only: the symbol layers of the OpenMapTiles transportation_name source layer (ids highway-name-path, -minor, -major).
+// Every other symbol layer (places, water, airports, road shields) is hidden.
+const KEEP_LABELS = /^highway[-_]name/;
+const MAP_LOG = {kept: [], hidden: []};
+function lightenMap(gl) {
+  const P = MAP_PALETTE, paint = (id, prop, v) => { try { gl.setPaintProperty(id, prop, v); } catch (e) { console.info('paint skipped', id, prop); } };
+  MAP_LOG.kept = []; MAP_LOG.hidden = [];
+  gl.getStyle().layers.forEach(l => {
+    if (l.type === 'symbol') {
+      if (KEEP_LABELS.test(l.id) && l['source-layer'] === 'transportation_name') {
+        MAP_LOG.kept.push(l.id); paint(l.id, 'text-color', P.text); paint(l.id, 'text-halo-color', P.halo); paint(l.id, 'text-halo-width', 1.5);
+      } else { MAP_LOG.hidden.push(l.id); gl.setLayoutProperty(l.id, 'visibility', 'none'); }
+    } else if (l.id === 'background') paint(l.id, 'background-color', P.background);
+    else if (l.id === 'building') { paint(l.id, 'fill-color', P.building); paint(l.id, 'fill-outline-color', P.buildingEdge); }
+    else if (l.id === 'park') paint(l.id, 'fill-color', P.park);
+    else if (/^landuse|^landcover/.test(l.id) && l.type === 'fill') paint(l.id, 'fill-color', P.landuse);
+    else if (l.id === 'water') paint(l.id, 'fill-color', P.water);
+    else if (/_casing$/.test(l.id)) paint(l.id, 'line-color', P.roadCasing);
+    else if (/_inner$|^highway_minor$|^highway_path$|_subtle$/.test(l.id)) paint(l.id, 'line-color', P.road);
+    else if (/^railway/.test(l.id)) paint(l.id, 'line-color', P.railway);
+    else if (/^boundary/.test(l.id)) paint(l.id, 'line-color', P.boundary);
+  });
+  console.info('[basemap] kept labels: ' + MAP_LOG.kept.join(',') + ' | hidden symbol layers: ' + MAP_LOG.hidden.join(','));
+}
+// If the MapLibre scripts or the style service are unreachable the page still works: the street layer degrades to an empty layer
+// (points, wall and panel are Leaflet and DOM only) and a warning is written to the console.
+function streetLayer() {
+  try {
+    if (window.maplibregl && L.maplibreGL) return L.maplibreGL({style: OFM_STYLE, attribution: OFM_ATTRIBUTION});
+    console.warn('[basemap] MapLibre GL scripts not available; the street basemap is disabled');
+  } catch (e) { console.warn('[basemap] could not create the street basemap: ' + e); }
+  return L.layerGroup();
+}
+const bases = {
+  street: streetLayer(),
+  aerial: L.tileLayer(C.tilesAerial, {maxNativeZoom: 19, maxZoom: 22, attribution: 'Powered by <a href="https://www.esri.com" target="_blank" rel="noopener">Esri</a> | Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community'})};
+bases.street.on('add', () => {
+  const gl = bases.street.getMaplibreMap && bases.street.getMaplibreMap();
+  if (!gl) return;
+  gl.once('load', () => lightenMap(gl));
+  gl.on('error', e => console.warn('[basemap] ' + ((e && e.error && e.error.message) || 'map service error')));
+});
+function base(name) {
+  Object.entries(bases).forEach(([k, l]) => k === name ? l.addTo(map) : map.removeLayer(l));
+  document.querySelectorAll('#base button').forEach(b => b.classList.toggle('on', b.dataset.l === name));
+}
+document.querySelectorAll('#base button').forEach(b => b.onclick = () => base(b.dataset.l));
+base(new URLSearchParams(location.search).get('layer') === 'aerial' ? 'aerial' : 'street');
+// Legend: list only the entries whose marks are on the map. The wall items (composed, left out, assumed facade, line of sight, target
+// point) need an ended case with a wall; "no product" needs an ended case whose status is not OK. Grades and the tick are always listed.
+let lastLeg = null;
+function renderLegend(st) {
+  const ended = st.order.map(n => st.cases[n].payload).filter(Boolean);
+  const wall = ended.some(p => p.wall && p.wall.length === 2), bad = ended.some(p => p.status !== 'OK');
+  const search = st.order.some(n => st.cases[n].q && st.cases[n].q.length);
+  const key = '' + wall + bad + search;
+  if (key === lastLeg) return;
+  lastLeg = key;
+  $('legitems').innerHTML = (search ? '<span class="lg"><i class="srch"></i>searched, panorama found</span><span class="lg"><i class="srch no"></i>searched, none</span><span class="lg"><i class="dot" style="background:#fff;box-shadow:0 0 0 1.5px ' + GREY + '"></i>candidate not chosen</span>' : '') + Object.entries(C.gradeName).map(([k, n]) => '<span class="lg">' + shape(k, 14) + '<b>' + esc(k) + '</b> ' + esc(n) + '</span>').join('') +
+    (wall ? '<span class="lg"><i class="dot" style="background:' + STN.main + '"></i>composed</span><span class="lg"><i class="dot" style="background:#fff;box-shadow:0 0 0 1.5px ' + GREY + '"></i>left out</span><span class="lg"><i class="sw"></i>assumed facade</span><span class="lg"><i class="los"></i>line of sight</span><span class="lg"><i class="dot" style="background:#14171a"></i>target point</span>' : '') +
+    '<span class="lg"><i class="tick"></i>viewing direction</span>' +
+    '<span class="lg"><svg width="16" height="12" aria-hidden="true"><path d="M8 11 L1 1 L15 1 Z" fill="rgba(198,140,60,.3)" stroke="' + INK + '" stroke-width="1.2"/></svg>field of view of a station, to the wall</span>' +
+    (bad ? '<span class="lg"><i class="dot" style="background:#fff;box-shadow:0 0 0 1.5px ' + GREY + '"></i>no product</span>' : '');
+}
+renderLegend({order: []});
+// The scale bar rides just above the legend, whatever height the legend wraps to.
+function placeScale() {
+  const g = document.querySelector('.leaflet-bottom.leaflet-left'), lg = $('legend');
+  if (g && lg) g.style.marginBottom = Math.round(lg.offsetHeight + parseFloat(getComputedStyle(lg).bottom) + 8) + 'px';
+}
+new ResizeObserver(placeScale).observe($('legend'));
+window.addEventListener('resize', placeScale);
+$('legtog').onclick = () => { const c = $('legend').classList.toggle('collapsed'); $('legtog').setAttribute('aria-expanded', String(!c)); };
+if (window.innerWidth < 1100) $('legtog').click();
+// While the targets card is open a click on the map belongs to the selection: the shapes of the run let it through.
+const selecting = () => !$('input').hidden;
+$('addt').onclick = () => { const open = $('input').hidden; $('input').hidden = !open; $('addt').setAttribute('aria-expanded', String(open)); };
+
+// ---- application state: the events read so far, the position in them, and a few UI choices ----
+const EVENTS = [];
+let cursor = 0, live = true, playing = false, timer = 0, speedIx = 0, pin = null, filter = 0, openStation = null, S = state(EVENTS, 0);
+const SPEEDS = [1, 2, 4];
+const openRows = new Set();
+let techLogOpen = false;
+let PROG = {};
+let REPLAY = false, RUN_ENDED = false;      // see modeLabel()
+// The part of the map the panel, the scrubber and the tools leave free; fit and fly both pad for it (same 999 px / 45 % as the CSS).
+function pad() {
+  if (window.innerWidth < 1000) return {paddingTopLeft: [24, 70], paddingBottomRight: [24, Math.round(window.innerHeight * 0.45) + 106], maxZoom: 20};
+  // The right padding is the panel's real width (it follows the window: clamp(340px, 32vw, 480px)) plus its margin.
+  const side = document.getElementById('side'), w = side ? Math.round(side.getBoundingClientRect().width) + 40 : 520;
+  return {paddingTopLeft: [40, 40], paddingBottomRight: [w, 110], maxZoom: 20};
+}
+const LAY = {};     // case name -> {group, gIn, gEnd, input, ended, markers, cones}
+
+function layerOf(name) {
+  if (!LAY[name]) {
+    const group = L.featureGroup();
+    LAY[name] = {group, gSr: L.featureGroup().addTo(group), gIn: L.featureGroup().addTo(group), gEnd: L.featureGroup().addTo(group), gOv: L.featureGroup(), input: null, ended: null, markers: {}, cones: {}, srKey: ''};
+    group.on('click', () => { if (selecting()) return; pin = name; paint(S); });
+  }
+  return LAY[name];
+}
+const cls = () => calm() ? '' : 'fadein';
+// Assumed building outline: drawn only from numbers the run already produced (main station position, viewing
+// heading, wall endpoints, wall distance of the main station). No vector footprint and no extra request: the outline comes from street-level imagery alone.
+// No building depth is drawn: nothing in the pipeline measures it. Only the facade (the wall line) is highlighted.
+const LABEL_OFFSET_M = 3, M_PER_DEG = 111320;
+// Overview marker: every ended case is drawn as a mark at payload.point in its grade colour plus a short tick along
+// payload.heading_deg (bearing clockwise from north). Both constants below are display choices, not measurements.
+// OVERVIEW_ZOOM: below this Leaflet zoom a case that has a wall shows only dot and tick; at or above it the full drawing (assumed
+// facade, stations, lines of sight, cones). Zoom 17 is about 0.8 m per pixel at Paris, where a 30 m wall is still about 37 px long.
+// TICK_PX: display length of the tick in screen pixels, not metres; it does not scale with the map.
+const OVERVIEW_ZOOM = 17, TICK_PX = 16;
+const toXY = (o, q) => [(q[1] - o[1]) * M_PER_DEG * Math.cos(o[0] * Math.PI / 180), (q[0] - o[0]) * M_PER_DEG];
+const toLL = (o, v) => [o[0] + v[1] / M_PER_DEG, o[1] + v[0] / (M_PER_DEG * Math.cos(o[0] * Math.PI / 180))];
+function drawAssumed(name, p, l, k) {
+  const g = l.gEnd, m = p.stations.find(s => s.role === 'main' && s.lat != null);
+  if (!m) return;
+  const o = [m.lat, m.lon], h = p.heading_deg;
+  let n = null, a = null, b = null;
+  if (p.wall && p.wall.length === 2) {
+    a = toXY(o, p.wall[0]); b = toXY(o, p.wall[1]);
+    const w = [b[0] - a[0], b[1] - a[1]], len = Math.hypot(w[0], w[1]);
+    if (len > 0) {
+      n = [-w[1] / len, w[0] / len];
+      if (n[0] * (a[0] + b[0]) / 2 + n[1] * (a[1] + b[1]) / 2 < 0) n = [-n[0], -n[1]];
+      const q = toLL(o, [(a[0] + b[0]) / 2 + n[0] * LABEL_OFFSET_M, (a[1] + b[1]) / 2 + n[1] * LABEL_OFFSET_M]);
+      L.circleMarker(q, {radius: 1, stroke: false, fill: false, interactive: false, className: k})
+        .bindTooltip('assumed facade', {permanent: true, direction: 'center', className: 'asm'}).addTo(g);
+    }
+  }
+  if (typeof h === 'number') {
+    const u = [Math.sin(h * Math.PI / 180), Math.cos(h * Math.PI / 180)];
+    let d = null;
+    if (n && n[0] * u[0] + n[1] * u[1] > 0.05) d = (n[0] * a[0] + n[1] * a[1]) / (n[0] * u[0] + n[1] * u[1]);
+    if (d == null || d <= 0) { d = m.wall_distance_m; if (d != null) console.info('[FALLBACK ALERT] line of sight length taken from wall_distance_m of the main station for ' + name); }
+    if (d != null && d > 0) {
+      const e = toLL(o, [u[0] * d, u[1] * d]);
+      L.polyline([o, e], {color: INK, weight: 2, className: k}).bindTooltip('line of sight from the main station, heading ' + h.toFixed(1) + '° from north', {direction: 'top', sticky: true}).addTo(g);
+      L.circleMarker(e, {radius: 3, color: INK, weight: 1, fillColor: INK, fillOpacity: 1, className: k}).addTo(g);
+    }
+  }
+}
+// Field of view of each final station of a followed run, where the case record has no measured span (p.spans) for it:
+// a ray along the heading of that station's frames (frame events) and the triangle of the frame's horizontal field of
+// view, 2 atan(w / 2f) (w from the mask event, f from the settings event; 90° for the 640 px FOV 90 frames). Both are
+// closed on the facade plane: the plane at d_registered_m from the main station, normal to the main heading (the wall
+// plane the registration measured). A station whose frames carry no heading, or a run without that distance, draws
+// nothing and says so ([FALLBACK ALERT]): no length is invented.
+function drawViews(name, p, c, g, k) {
+  const st = (S && S.settings) || null, m = p.stations.find(s => s.role === 'main' && s.lat != null);
+  if (!c || !st || !m || !(p.d_registered_m > 0)) {
+    if (c && c.frames.length) console.info('[FALLBACK ALERT] view triangles not drawn for ' + name + ': ' + (!st ? 'no settings event' : !m ? 'main station position unknown' : 'no d_registered_m'));
+    return;
+  }
+  const head = r => { const f = c.frames.filter(e => e.role === r && typeof e.heading === 'number').slice(-1)[0]; return f ? f.heading : null; };
+  const mk = c.masks.filter(e => e.w).slice(-1)[0];
+  if (!mk) { console.info('[FALLBACK ALERT] view triangles not drawn for ' + name + ': the mask events carry no frame width'); return; }
+  const half = Math.atan(mk.w / (2 * st.frame_focal_px)), hm = head('main');
+  if (hm == null) return;
+  const o = [m.lat, m.lon], un = [Math.sin(hm * Math.PI / 180), Math.cos(hm * Math.PI / 180)], d = p.d_registered_m;
+  const unit = a => [Math.sin(a), Math.cos(a)], dot = (a, b) => a[0] * b[0] + a[1] * b[1];
+  // The main station last, so its triangle is drawn on top of its neighbours'.
+  [...p.stations].sort((a, b) => (a.role === 'main') - (b.role === 'main')).forEach(s => {
+    if (s.lat == null || (p.spans && p.spans[s.role])) return;
+    const h = head(s.role);
+    if (h == null) return;
+    const x = toXY(o, [s.lat, s.lon]), D = d - dot(x, un), a = h * Math.PI / 180;
+    const reach = v => { const c0 = dot(v, un); return c0 > 0.05 && D > 0 ? toLL(o, [x[0] + v[0] * D / c0, x[1] + v[1] * D / c0]) : null; };
+    const l = reach(unit(a - half)), r = reach(unit(a + half)), e = reach(unit(a));
+    const col = stnFill(s.role), deg = (2 * half * 180 / Math.PI).toFixed(0);
+    if (l && r) L.polygon([[s.lat, s.lon], l, r], {color: INK, weight: 1.5, opacity: 0.9, fillColor: col, fillOpacity: 0.3, className: k})
+      .bindTooltip(esc(name) + ' ' + esc(role(s.role)) + ': field of view ' + deg + '°, heading ' + h.toFixed(1) + '° from north, closed on the wall plane ' + d.toFixed(1) + ' m from the main station', {sticky: true}).addTo(g);
+    if (e) L.polyline([[s.lat, s.lon], e], {color: INK, weight: 2, dashArray: '6 4', className: k}).addTo(g);
+  });
+}
+function drawEnded(name, p, l, c) {
+  const g = l.gEnd, k = cls();
+  drawAssumed(name, p, l, k);
+  drawViews(name, p, c, g, k);
+  p.stations.forEach(s => {
+    const sv = p.spans['seen:' + s.role], sp = p.spans[s.role];
+    const cone = {};
+    if (s.lat != null && sv) cone.seen = L.polygon([[s.lat, s.lon], sv[0], sv[1]], {color: C.composed, weight: 1.5, dashArray: '5 5', fill: false, opacity: 0.75, className: k}).addTo(g);
+    if (s.lat != null && sp) cone.owned = L.polygon([[s.lat, s.lon], sp[0], sp[1]], {color: C.composed, weight: 1, fillColor: gcol(p), fillOpacity: 0.18, className: k}).addTo(g);
+    l.cones[s.role] = cone;
+  });
+  if (p.wall) { L.polyline(p.wall, {color: '#fff', weight: 16.5, className: k}).addTo(g); L.polyline(p.wall, {color: INK, weight: 11, className: k}).addTo(g); L.polyline(p.wall, {color: gcol(p), weight: 7.5, className: k}).addTo(g); }
+  p.stations.forEach(s => {
+    if (s.lat == null) return;
+    const base = s.role === 'main' ? 8 : /^out\d?_/.test(s.role) ? 4 : 5.5;
+    const m = L.circleMarker([s.lat, s.lon], Object.assign({radius: base, weight: 2, className: k}, s.composed ? {color: INK, fillColor: stnFill(s.role), fillOpacity: 1} : {color: GREY, fillColor: '#fff', fillOpacity: 0.55}))
+      .bindTooltip(esc(name) + ' ' + esc(role(s.role)) + (s.composed ? ' composed' : ' left out'), {direction: 'top'}).addTo(g);
+    m._base = base;
+    m.on('mouseover', () => hl(name, s.role, true)).on('mouseout', () => hl(name, s.role, false))
+      .on('click', ev => { if (selecting()) return; L.DomEvent.stopPropagation(ev); pickStation(name, s.role); });
+    l.markers[s.role] = m;
+  });
+  if (p.point) L.circleMarker(p.point, {radius: 4, color: '#fff', weight: 1.5, fillColor: '#14171a', fillOpacity: 1, className: k}).bindTooltip('point on the wall', {direction: 'left', offset: [-8, 0]}).addTo(g);
+}
+// Overview marker of one ended case: the grade shape (same shapes as the legend and the chips) at payload.point with a tick along
+// payload.heading_deg. A case whose status is not OK is a hollow grey dot (no product). Pure screen geometry: the tick is TICK_PX
+// pixels at every zoom. The marker is a divIcon, so it never scales with the map.
+function drawOverview(name, p, l) {
+  l.gOv.clearLayers();
+  if (!p.point) return;
+  const ok = p.status === 'OK', h = p.heading_deg, R = 8, T = TICK_PX, SZ = 2 * (R + T + 4), c = SZ / 2;
+  let svg = '<svg width="' + SZ + '" height="' + SZ + '" viewBox="0 0 ' + SZ + ' ' + SZ + '" aria-hidden="true">';
+  if (typeof h === 'number') {
+    const x = c + (R - 2 + T) * Math.sin(h * Math.PI / 180), y = c - (R - 2 + T) * Math.cos(h * Math.PI / 180);
+    svg += '<line x1="' + c + '" y1="' + c + '" x2="' + x.toFixed(2) + '" y2="' + y.toFixed(2) + '" stroke="#fff" stroke-width="5" stroke-linecap="round"/>' +
+      '<line x1="' + c + '" y1="' + c + '" x2="' + x.toFixed(2) + '" y2="' + y.toFixed(2) + '" stroke="' + INK + '" stroke-width="2.2" stroke-linecap="round"/>';
+  }
+  const k = 2 * R / 16;
+  if (ok && SHAPE[p.grade]) svg += '<g transform="translate(' + (c - R) + ' ' + (c - R) + ') scale(' + k + ')" fill="' + gcol(p) + '" stroke="' + shapeStroke(p.grade) + '" stroke-width="' + shapeWidth(p.grade, 1.6) + '">' + SHAPE[p.grade] + '</g>';
+  else svg += '<circle cx="' + c + '" cy="' + c + '" r="' + (R - 2) + '" fill="#fff" stroke="' + GREY + '" stroke-width="2"/>';
+  svg += '</svg>';
+  const word = ok && p.grade ? 'grade ' + p.grade + ', ' + (p.grade_name || '') : 'no product';
+  L.marker(p.point, {icon: L.divIcon({className: 'ovm', html: svg, iconSize: [SZ, SZ], iconAnchor: [c, c]}), keyboard: false, riseOnHover: true})
+    .bindTooltip(esc(name) + ': ' + esc(word), {direction: 'top', offset: [0, -R]})
+    .on('click', ev => { if (selecting()) return; L.DomEvent.stopPropagation(ev); pin = name; paint(S); if (boundsOf(p).length) focusCase(name); else fly(p.point); }).addTo(l.gOv);
+}
+// Level of detail: a case with a wall shows dot and tick below OVERVIEW_ZOOM and the full drawing at or above it; a case without a
+// wall shows its dot and tick at every zoom (its full drawing, if any, stays on).
+function lod(l) {
+  if (!l.ended) { l.group.removeLayer(l.gOv); return; }
+  const wall = !!(l.ended.wall && l.ended.wall.length === 2), full = !wall || map.getZoom() >= OVERVIEW_ZOOM;
+  if (full || !wall) { if (!l.group.hasLayer(l.gEnd)) l.group.addLayer(l.gEnd); } else l.group.removeLayer(l.gEnd);
+  if (full) { if (!l.group.hasLayer(l.gSr)) l.group.addLayer(l.gSr); } else l.group.removeLayer(l.gSr);
+  if (full && wall) l.group.removeLayer(l.gOv); else if (!l.group.hasLayer(l.gOv)) l.group.addLayer(l.gOv);
+}
+map.on('zoomend', () => Object.values(LAY).forEach(lod));
+function hl(name, r, on) {
+  const l = LAY[name];
+  if (l) {
+    const m = l.markers[r], c = l.cones[r];
+    if (m) m.setStyle({radius: m._base + (on ? 3 : 0), weight: on ? 3 : 2});
+    if (c && c.owned) c.owned.setStyle({weight: on ? 2.5 : 1, fillOpacity: on ? 0.4 : 0.18});
+    if (c && c.seen) c.seen.setStyle({weight: on ? 3 : 1.5});
+  }
+  const row = document.querySelector('#detail .st[data-case="' + CSS.escape(name) + '"][data-role="' + CSS.escape(r) + '"]');
+  if (row) row.classList.toggle('hl', on);
+}
+function pickStation(name, r) {
+  pin = name; openStation = {name, role: r};
+  paint(S);
+  const row = document.querySelector('#detail .st[data-role="' + CSS.escape(r) + '"]');
+  if (row) row.scrollIntoView({block: 'nearest', behavior: calm() ? 'auto' : 'smooth'});
+}
+
+// Search layer (follow only): each metadata query of the run as the circle it searched (centre `at`, radius `radius_m`,
+// both from the query event), a thin line to the panorama it answered when the server knows where that panorama is, and
+// the candidate pool: chosen stations in their role colour, the others hollow. Panorama positions come from /stations
+// (PANOS, in memory, never written by the page). Once the case ends the station marks are drawn by drawEnded, so only the candidates
+// not chosen stay here.
+let PANOS = {}, PANOS_N = 0;
+const SEARCH_NONE = '#7B2D3B';
+function drawSearch(name, c, g) {
+  const seen = {};
+  c.q.forEach(q => { if (q.at) seen[q.at.join(',') + '|' + q.radius_m] = q; });
+  Object.values(seen).forEach(q => {
+    const ok = q.status === 'OK', where = PANOS[q.pano];
+    L.circle(q.at, {radius: q.radius_m, color: ok ? INK : SEARCH_NONE, weight: 1, opacity: ok ? 0.45 : 0.8, dashArray: ok ? null : '3 3', fillColor: INK, fillOpacity: ok ? 0.04 : 0, interactive: false}).addTo(g);
+    L.circleMarker(q.at, {radius: 2, stroke: false, fillColor: ok ? INK : SEARCH_NONE, fillOpacity: 0.9})
+      .bindTooltip(ok ? 'searched within ' + q.radius_m + ' m: panorama found' : 'searched within ' + q.radius_m + ' m: no panorama', {direction: 'top'}).addTo(g);
+    if (ok && where) L.polyline([q.at, [where.lat, where.lon]], {color: GREY, weight: 1, opacity: 0.7, dashArray: '2 3', interactive: false}).addTo(g);
+  });
+  const chosen = {};
+  Object.entries((c.stn && c.stn.chosen) || (c.pool && c.pool.chosen) || {}).forEach(([r, p]) => { chosen[p] = r; });
+  ((c.pool && c.pool.candidates) || []).forEach(k => {
+    const where = PANOS[k.pano], r = chosen[k.pano];
+    if (!where || (r && c.payload)) return;
+    const along = typeof k.s_m === 'number' ? k.s_m.toFixed(1) + ' m along the street' : '';
+    const say = (r ? esc(role(r)) + ' station' : 'candidate not chosen') + (along ? ', ' + along : '') + (k.date ? ', captured ' + esc(k.date) : '');
+    L.circleMarker([where.lat, where.lon], r ? {radius: 6, weight: 2, color: INK, fillColor: stnFill(r), fillOpacity: 1} : {radius: 5, weight: 1.5, color: GREY, dashArray: '2 2', fillColor: '#fff', fillOpacity: 0.8})
+      .bindTooltip(esc(name) + ' ' + say, {direction: 'top'}).addTo(g);
+  });
+}
+function drawMap(st) {
+  Object.keys(LAY).forEach(name => { if (!st.cases[name] && map.hasLayer(LAY[name].group)) map.removeLayer(LAY[name].group); });
+  st.order.forEach(name => {
+    const c = st.cases[name], l = layerOf(name);
+    if (!map.hasLayer(l.group)) l.group.addTo(map);
+    if (c.point && !c.payload && !l.input) {
+      l.input = L.circleMarker(c.point, {radius: 7, color: '#fff', weight: 2, fillColor: '#14171a', fillOpacity: 1})
+        .bindTooltip(esc(name) + ' target', {direction: 'left', offset: [-12, 0], permanent: true, className: 'tgt'}).addTo(l.gIn);
+    }
+    if ((!c.point || c.payload) && l.input) { l.gIn.clearLayers(); l.input = null; }
+    const sk = c.q.length + '|' + (c.pool ? c.pool.seq : '') + '|' + (c.stn ? c.stn.seq : '') + '|' + PANOS_N;
+    if (l.srKey !== sk) { l.srKey = sk; l.gSr.clearLayers(); drawSearch(name, c, l.gSr); }
+    if (c.payload && l.ended !== c.payload) { l.gEnd.clearLayers(); l.markers = {}; l.cones = {}; drawEnded(name, c.payload, l, c); drawOverview(name, c.payload, l); l.ended = c.payload; lod(l); }
+    if (!c.payload && l.ended) { l.gEnd.clearLayers(); l.gOv.clearLayers(); l.markers = {}; l.cones = {}; l.ended = null; lod(l); if (!l.group.hasLayer(l.gEnd)) l.group.addLayer(l.gEnd); }
+  });
+}
+
+// ---- camera: only on a change of case, never while a user drags the slider ----
+// A move made by the page itself is told from one made by the user (drag, wheel, zoom control): within 900 ms of a fit or fly it is ours.
+let userMoved = false, autoUntil = 0, lastFit = '';
+function ours() { userMoved = false; autoUntil = performance.now() + 900; }
+map.on('dragstart zoomstart', () => { if (performance.now() > autoUntil) userMoved = true; });
+function fly(pt) {
+  ours();
+  // Centre the point in the free part of the map: shift the centre by half the difference of the paddings.
+  const p = pad(), z = 18;
+  const off = L.point((p.paddingBottomRight[0] - p.paddingTopLeft[0]) / 2, (p.paddingBottomRight[1] - p.paddingTopLeft[1]) / 2);
+  const c = map.unproject(map.project(pt, z).add(off), z);
+  if (calm()) map.setView(c, z, {animate: false}); else map.flyTo(c, z, {duration: 0.4});
+}
+function fit(pts) { if (pts.length) ours(); if (pts.length) map.fitBounds(pts, Object.assign({animate: !calm(), duration: 0.2}, pad())); }
+function boundsOf(p) {
+  // The target point joins the fit only next to a wall or a station: with neither, the bounds stay empty and the
+  // callers fly to the point at the overview zoom instead of fitting a single point at the maximum zoom.
+  const b = [...(p.wall || []), ...p.stations.filter(s => s.lat != null).map(s => [s.lat, s.lon])];
+  return b.length && p.point ? [...b, p.point] : b;
+}
+// At the end of a run with more than one ended case the map is fitted to all their points; a single-case run keeps the per-case fit.
+function allPoints() { return S.order.filter(n => S.cases[n].payload && S.cases[n].payload.point).map(n => S.cases[n].payload.point); }
+function fitAllAtEnd() { const pts = allPoints(); if (S.ended && pts.length > 1) { fit(pts); return true; } return false; }
+function follow(prev, n) {
+  for (let i = n - 1; i >= prev; i--) {
+    const e = EVENTS[i];
+    if (e.kind === 'run_end' && fitAllAtEnd()) return;
+    if (e.kind === 'case_start' && e.point) { fly(e.point); return; }
+    if (e.kind === 'case_end' && e.payload) { if (boundsOf(e.payload).length) fit(boundsOf(e.payload)); else if (e.payload.point) fly(e.payload.point); return; }
+  }
+}
+function focusCase(name, soft) {
+  const c = S.cases[name];
+  if (!c) return;
+  const key = name + (c.payload ? ':end' : ':in');
+  if (soft && userMoved && lastFit === key) return;
+  lastFit = key;
+  // A case without a wall or station positions has no bounds to fit: fly to its point instead.
+  if (c.payload && boundsOf(c.payload).length) fit(boundsOf(c.payload)); else if (c.payload && c.payload.point) fly(c.payload.point); else if (c.point) fly(c.point);
+}
+function focusOn(n) {
+  if (n > 0 && EVENTS[n - 1].kind === 'run_end' && fitAllAtEnd()) return;
+  let i = n - 1;
+  while (i >= 0 && !EVENTS[i].case) i--;
+  if (i >= 0) focusCase(EVENTS[i].case, true);
+}
+
+// ---- painting from a state ----
+const shownName = st => (pin && st.cases[pin]) ? pin : st.active;
+const SHORT = {1: 'Street', 2: 'Stations', 3: 'Views', 4: 'Top', 5: 'Compose', 6: 'Grade'};
+const stageLabel = id => (STAGES.find(s => s.id === id) || {}).label || '';
+
+function stageBar(c) {
+  return '<ol class="stages" aria-label="Stages of the run">' + STAGES.map(s => {
+    const lit = c.stages[s.id], cur = c.cur === s.id;
+    return '<li><button data-stage="' + s.id + '" class="' + (cur ? 'cur' : lit ? 'done' : '') + '" aria-pressed="' + (filter === s.id) + '"' + (cur ? ' aria-current="step"' : '') +
+      ' aria-label="' + esc(s.label) + '" title="' + esc(s.label) + ': show only its steps">' + esc(SHORT[s.id] || s.label) + '</button></li>';
+  }).join('') + '</ol>';
+}
+function running(c) {
+  const pt = c.point ? c.point[0].toFixed(6) + ' N, ' + c.point[1].toFixed(6) + ' E' : '&ndash;';
+  const say = c.newest ? esc(plain(c.newest).text) : 'Case ' + esc(c.name) + ' started';
+  return '<div class="head"><h1>' + esc(c.name) + '</h1><span class="sub">running</span></div>' + stageBar(c) +
+    '<h2>Newest step</h2><p class="say">' + say + '</p>' +
+    '<p class="lead">Input point ' + pt + '. ' + c.n + (c.n === 1 ? ' step' : ' steps') + ' so far.</p>' +
+    (c.q.length ? '' : '<p class="empty">Station positions appear on the map when the case ends.</p>');
+}
+// Film: what the run did for one case, in the order it did it, built only from the follow events up to the cursor
+// (so the slider replays it). Frames are served from where they were bought (/frame names them by event); masks, warps
+// and merges are the small pictures observe.py wrote under cases/<case>/film/. A run made without follow has none of
+// these events, and the film says so instead of showing nothing.
+const fileUrl = (f, seq) => '/files/' + f.split('/').map(encodeURIComponent).join('/') + '?s=' + seq;
+// `over`: markup laid over the picture (the wall band lines), positioned in its box.
+const fig = (url, cap, alt, over) => '<figure><a href="' + esc(url) + '" target="_blank" rel="noopener" title="Open full size"><span class="pic" style="display:block"><img loading="lazy" data-src="' + esc(url) + '" src="' + esc(url) + '" alt="' + esc(alt) + '" onerror="filmRetry(this)">' + (over || '') + '</span></a><figcaption>' + cap + '</figcaption></figure>';
+// A loopback reply is sometimes cut (see the orthophoto loader below): a thumbnail that fails is asked again, up to 3
+// times, with a growing pause and a cache-busting suffix; data-src keeps the address it was built with.
+function filmRetry(img) {
+  const n = +(img.dataset.r || 0);
+  if (n >= 3) return;
+  img.dataset.r = n + 1;
+  setTimeout(() => { img.src = img.dataset.src + (img.dataset.src.includes('?') ? '&' : '?') + 'r=' + (n + 1); }, 400 * (n + 1));
+}
+const byRole = (list, last) => {
+  const out = {};
+  list.forEach(e => { const k = e.role + '|' + e.pitch; if (last || !out[k]) out[k] = e; });
+  const roles = [];
+  Object.values(out).forEach(e => { if (!roles.includes(e.role)) roles.push(e.role); });
+  return roles.map(r => [r, Object.values(out).filter(e => e.role === r).sort((a, b) => a.pitch - b.pitch)]);
+};
+const MASK_KEY = [['#464646', 'building'], ['#4682B4', 'sky'], ['#6B8E23', 'vegetation'], ['#804080', 'road'], ['#F423E8', 'sidewalk'], ['#00008E', 'car'], ['#7B2D3B', 'outline: the target building']];
+function film(c, settings) {
+  const name = c.name, out = [];
+  if (!c.q.length && !c.frames.length && !c.masks.length && !c.warps.length) {
+    return c.payload ? '<p class="empty">The search, the frames, the masks and the warps of this case were not recorded: run it with follow to watch them.</p>' : '';
+  }
+  if (c.q.length) {
+    const ok = c.q.filter(q => q.status === 'OK').length;
+    out.push('<h3>1. Search <span>free metadata calls, nothing bought</span></h3><p>' + c.q.length + ' queries around the target, ' + ok + ' answered with a panorama. Each one is a circle on the map.</p>');
+  }
+  if (c.pool) {
+    const chosen = {};
+    Object.entries((c.stn && c.stn.chosen) || c.pool.chosen || {}).forEach(([r, p]) => { chosen[p] = r; });
+    const rows = (c.pool.candidates || []).map(k => '<tr><td>' + (chosen[k.pano] ? '<i class="dot" style="background:' + stnFill(chosen[k.pano]) + ';width:9px;height:9px"></i> ' + esc(role(chosen[k.pano])) : 'not chosen') + '</td><td class="r">' + num(k.s_m, ' m', 1) + '</td><td class="r">' + esc(k.date || '') + '</td></tr>').join('');
+    out.push('<h3>2. Stations <span>' + (c.pool.candidates || []).length + ' panoramas along the street</span></h3><table><tr><td><b>role</b></td><td class="r"><b>along the street</b></td><td class="r"><b>captured</b></td></tr>' + rows + '</table>' +
+      (c.stn ? '<p>Facing ' + num(c.stn.heading, '°', 0) + ' from north; ' + Object.values(c.stn.frames || {}).reduce((a, f) => a + f.length, 0) + ' frames to read, tilts ' + esc(Object.values(c.stn.frames || {})[0] ? Object.values(c.stn.frames)[0].join('°, ') + '°' : '') + '.</p>' : ''));
+  }
+  if (c.frames.length) {
+    out.push('<h3>3. Frames <span>Street View imagery &copy; Google</span></h3>' + byRole(c.frames, false).map(([r, fs]) =>
+      '<div class="row3">' + esc(role(r)) + '</div><div class="strip">' + fs.map(f => fig('/frame?case=' + encodeURIComponent(name) + '&n=' + f.n, 'tilt ' + num(f.pitch, '°', 0), role(r) + ' frame')).join('') + '</div>').join(''));
+  }
+  const grid = lastOf(c.steps, 'grid');
+  if (c.masks.length) {
+    out.push('<h3>4. Segmentation <span>one mask per frame</span></h3><div>' + MASK_KEY.map(([k, t]) => '<span class="key"><i style="background:' + k + '"></i>' + t + '</span>').join('') +
+      (bandOn(grid) ? '<span class="key"><i style="border-top:2px dashed #7B2D3B;height:0"></i>wall foot and wall top of the grid (main views, centre column)</span>' : '') + '</div>' +
+      byRole(c.masks, true).map(([r, ms]) => '<div class="row3">' + esc(role(r)) + '</div><div class="strip">' + ms.map(m => fig(fileUrl(m.file, m.seq), 'tilt ' + num(m.pitch, '°', 0) + ', building ' + pct(m.building_share) + (m.verdict ? ', top ' + esc(String(m.verdict).toLowerCase()) : ''), role(r) + ' mask', r === 'main' ? bandLines(grid, m, settings) : '')).join('') + '</div>').join(''));
+  }
+  if (c.seps.length) {
+    out.push('<h3>5. Building separation <span>which building is the target</span></h3><div>' + SEP_KEY.map(([k, t]) => '<span class="key"><i style="background:' + k + '"></i>' + t + '</span>').join('') + '</div>' +
+      byRole(c.seps, true).map(([r, ss]) => '<div class="row3">' + esc(role(r)) + '</div><div class="strip">' + ss.map(s => fig('/frame?case=' + encodeURIComponent(name) + '&n=' + s.n, 'tilt ' + num(s.pitch, '°', 0) + ', ' + s.k + (s.k === 1 ? ' building' : ' buildings') + (s.silent ? '; no single target: the outline is all the building' : '; target ' + pct(s.central_share) + ' of the frame'), role(r) + ' frame with its building separation', '<img class="ov" src="' + esc(fileUrl(s.file, s.seq)) + '" alt="">')).join('') + '</div>').join(''));
+  }
+  const viewRoles = [];
+  c.views.forEach(v => { const r = viewRole(v); if (r && !viewRoles.includes(r)) viewRoles.push(r); });
+  if (viewRoles.length) {
+    out.push('<h3>6. View check <span>is this view usable, and what hides it</span></h3>' + viewRoles.map(r => viewCard(c, r, settings)).join(''));
+  }
+  if (grid) {
+    const e = grid.evidence || {};
+    out.push('<h3>7. Wall and grid</h3><p>' + esc(plain(grid).text) + (grid.value != null ? ' The wall runs from ' + num(e.e_lo, '°', 1) + ' to ' + num(e.e_top, '°', 1) + ' seen from the main station' + (e.d_m != null && e.d_m === e.d_m ? ', its foot read ' + num(e.d_m, ' m', 1) + ' away' : '') + '.' : '') + '</p>');
+  }
+  const passes = [...new Set(c.warps.map(w => w.composition).concat(c.merges.map(m => m.composition)).concat(c.regs.map(g => g.composition)))].sort((a, b) => a - b);
+  const reasons = c.steps.filter(s => s.step !== 'grid');
+  passes.forEach((n, i) => {
+    const ws = c.warps.filter(w => w.composition === n), m = c.merges.filter(x => x.composition === n).slice(-1)[0], g = c.regs.filter(x => x.composition === n).slice(-1)[0];
+    const tag = passes.length > 1 ? ' <span>composition ' + n + '</span>' : '';
+    // A second or third pass exists because of a decision noted after the pass before it (window top, then a failed retry).
+    const why = i > 0 && reasons[i - 1] ? '<p>' + esc(plain(reasons[i - 1]).text) + '</p>' : '';
+    if (g) out.push('<h3>8. Register the neighbours' + tag + '</h3>' + why + regTable(g));
+    if (ws.length) out.push('<h3>9. Warp to the facade plane' + tag + '</h3>' + (g ? '' : why) + '<div class="strip">' + ws.map(w => fig(fileUrl(w.file, w.seq), esc(role(w.role)), role(w.role) + ' warped')).join('') + '</div>');
+    if (m) out.push('<h3>10. Merge' + tag + '</h3><div class="strip one">' + fig(fileUrl(m.file, m.seq), 'the warped views merged', 'merged mosaic') + '</div>' +
+      (m.owner_file ? '<div class="strip one">' + fig(fileUrl(m.owner_file, m.seq), (m.legend || []).map(([k, t]) => '<span class="key"><i style="background:' + esc(k) + '"></i>' + esc(t) + '</span>').join('') + 'which view gives each pixel', 'owner map') + '</div>' : ''));
+  });
+  reasons.slice(Math.max(0, passes.length - 1)).forEach(s => out.push('<p>' + esc(plain(s).text) + '</p>'));
+  if (c.payload) {
+    const p = c.payload;
+    out.push('<h3>11. Orthophoto and grade</h3><p>' + (p.grade ? 'Grade ' + esc(p.grade) + ', ' + esc(p.grade_name || '') + (p.untrusted != null ? '; ' + pct(p.untrusted) + ' of the image not trusted (no station sees it, or it is masked)' : '') + '. ' : 'No grade. ') + 'The image is shown at the top of this panel.</p>');
+  }
+  return '<h2>How the run got here</h2>' + out.join('');
+}
+// The newest decision of `step` in a list of decision events.
+const lastOf = (list, step) => list.filter(e => e.step === step).slice(-1)[0] || null;
+// The role a view decision is about: in its evidence, or its value for a move of react_group (run/batch.py:366).
+const viewRole = v => (v.evidence || {}).role || (v.step === 'move' && typeof v.value === 'string' ? v.value : null);
+const SEP_KEY = [['rgba(123,45,59,.55)', 'the target building'], ['rgba(230,159,0,.45)', 'other buildings, one colour each (laid over the frame)']];
+const bandOn = g => !!(g && g.value != null && g.evidence && g.evidence.e_lo != null && g.evidence.e_top != null);
+// Row of an elevation in a frame at `pitch`: the inverse of orthophoto/canvas.py elevation_of_row
+// (e = pitch + atan((hc - row) / f)), so row = hc - f tan(e - pitch), hc = (h - 1) / 2 or h / 2 as config says. Exact on the
+// centre column; the settings event carries f and the principal point rule, the mask event the frame height.
+function bandLines(grid, m, settings) {
+  if (!bandOn(grid) || !settings || !m.h) return '';
+  const h = m.h, f = settings.frame_focal_px, hc = settings.principal_centre ? (h - 1) / 2 : h / 2;
+  return [['wall top', grid.evidence.e_top], ['wall foot', grid.evidence.e_lo]].map(([t, e]) => {
+    const y = (hc - f * Math.tan((e - m.pitch) * Math.PI / 180)) / h;
+    return y >= 0 && y <= 1 ? '<i class="bl" style="top:' + (100 * y).toFixed(2) + '%"><b>' + t + '</b></i>' : '';
+  }).join('');
+}
+// One bar: `v` in 0..1 with an optional threshold tick; signed bars (lift) are centred, from -span to +span.
+function bar(label, v, tick, signed, span) {
+  if (typeof v !== 'number') return '';
+  let fill;
+  if (signed) {
+    const w = Math.min(Math.abs(v) / span, 1) * 50;
+    fill = '<i class="mid"></i><i class="fl' + (v < 0 ? ' neg' : '') + '" style="left:' + (v < 0 ? 50 - w : 50) + '%;width:' + w + '%"></i>';
+  } else fill = '<i class="fl" style="width:' + (100 * Math.max(0, Math.min(1, v))).toFixed(1) + '%"></i>';
+  const tk = typeof tick === 'number' ? '<i class="tk" style="left:calc(' + (100 * (signed ? 0.5 + tick / span / 2 : tick)).toFixed(1) + '% - 1px)" title="threshold ' + tick + '"></i>' : '';
+  return '<div class="bar"><span>' + esc(label) + '</span><span class="tr">' + fill + tk + '</span><span class="v">' + (signed && v > 0 ? '+' : '') + v.toFixed(signed ? 3 : 2) + '</span></div>';
+}
+const chip = (t, kind) => '<span class="chip' + (kind ? ' ' + kind : '') + '">' + esc(t) + '</span>';
+// View check card of one role: the decisions run/batch.py notes in models_group and react_group, drawn, not printed.
+function viewCard(c, r, settings) {
+  const vs = c.views.filter(v => viewRole(v) === r), last = s => lastOf(vs, s);
+  const kv = last('keep view'), c1 = last('view rule c1'), oc = last('occlusion height'), rc = last('view reject cause'), tr = last('truncation'), mv = last('move');
+  const parts = [];
+  if (kv) {
+    const e = kv.evidence || {};
+    parts.push(kv.value == null ? '<p class="note">Classifier not installed: the view was not judged.</p>'
+      : bar('classifier: usable', kv.score, e.threshold) + '<p class="note">Usable when the bar passes the tick (' + (typeof e.threshold === 'number' ? e.threshold.toFixed(2) : '') + '); recorded only, the run keeps the view.</p>');
+  }
+  if (c1) {
+    const e = c1.evidence || {};
+    parts.push(bar('rule: main view', e.p_keep) + bar('rule: hidden', e.p_hidden, e.t_hid) + bar('rule: drop', c1.score, e.t_drop) +
+      '<p class="note">Drop when its bar passes its tick, else secondary when hidden passes its tick, else main' + (e.full_override ? '; obstacles cover the view, so it is dropped' : '') + (e.applied ? '.' : '; recorded only.') + '</p>');
+  }
+  if (oc) {
+    const sh = (oc.evidence || {}).shares || {}, s = settings || {};
+    parts.push(['upper', 'middle', 'lower'].map(b => bar('obstacles, ' + b + ' band', sh[b], b === 'lower' ? null : (b === 'upper' ? s.occlusion_tall : s.occlusion_full))).join('') +
+      '<p class="note">Share of obstacle pixels (trees, cars, poles...) in each height band of the central third' + (s.occlusion_tall != null ? '; TALL when the upper band passes ' + s.occlusion_tall + ', FULL when upper and middle both pass ' + s.occlusion_full : '') + ((oc.evidence || {}).rule_on ? '.' : '; recorded only.') + '</p>');
+  }
+  if (rc) {
+    const lift = (rc.evidence || {}).lift || {}, s = settings || {};
+    parts.push(Object.keys(lift).map(b => bar('greyed ' + b + ' band', lift[b], s.reject_lift, true, 0.3)).join('') +
+      '<p class="note">How much the classifier score rises when one band is greyed out; the tick is the rise that names a band as the cause. ' + esc(plain(rc).text) + '</p>');
+  }
+  if (mv) parts.push('<p class="note">' + esc(plain(mv).text) + '</p>');
+  // A chip is red only when its decision acts on the run; a decision recorded only gets the neutral chip, so a
+  // reader does not take a logged verdict for a dropped view (the classifier is always recorded only, see 'keep view').
+  const c1Acts = c1 && c1.value === 'NOT_MAIN' && (c1.evidence || {}).applied && r === 'main';
+  const verdict = c1 ? chip(c1.value, c1.value === 'MAIN' ? 'ok' : (c1Acts ? 'bad' : '')) : '';
+  // The classifier is recorded only and never drops a view, so its verdict stays under "why" (bar, tick and note) and
+  // takes no chip in the heading: a heading "not usable" over a view the run uses reads as a contradiction.
+  const kvChip = '';
+  const ocChip = oc ? chip('obstacles ' + oc.value, oc.value === 'LOW' ? 'ok' : ((oc.evidence || {}).rule_on ? 'bad' : '')) : '';
+  const trChip = tr ? chip('top ' + String(tr.value).toLowerCase(), tr.value === 'COMPLETE' ? 'ok' : 'bad') : '';
+  // First line: what the card does to the run, in words; the bars and their rules fold under "why".
+  // What the rule does (config.py VIEW_C1 and run/batch.py models_group): with the rule applied, a MAIN station judged
+  // NOT_MAIN ends its case (VIEW_NOT_MAIN) before any close-up is asked; every other verdict and station stays logged.
+  const e1 = c1 ? c1.evidence || {} : {}, why1 = e1.full_override ? ' (obstacles cover the view)' : '';
+  const act = !c1 ? (kv ? 'Recorded only: the run keeps this view.' : '')
+    : !e1.applied ? 'Recorded only: the rule is switched off, the run keeps this view' + (c1.value === 'NOT_MAIN' ? ' although it would drop it' + why1 : '') + '.'
+    : r !== 'main' ? 'Recorded only: the rule acts on the main station, the run keeps this view.'
+    : c1.value === 'NOT_MAIN' ? 'Acts: the case stops here' + why1 + ', no close-up is bought for it.'
+    : 'Passes: the main view is kept and the case goes on.';
+  return '<div class="vc"><h4>' + esc(role(r)) + ' ' + verdict + kvChip + ocChip + trChip + '</h4>' + (act ? '<p class="act">' + esc(act) + '</p>' : '') +
+    (parts.length ? '<details><summary>why</summary>' + parts.join('') + '</details>' : '') + '</div>';
+}
+// Registration of one composition pass (observe.py register event): each neighbour kept or not, its matches and the wall
+// distance its fit gives; then the image distance and the scale the warp uses.
+function regTable(g) {
+  const rows = Object.entries(g.sides || {}).map(([r, s]) => '<tr><td>' + esc(role(r)) + '</td><td>' + (s.kept ? 'kept' : 'not kept') + '</td><td class="r">' + (s.inliers != null ? s.inliers + ' of ' + s.matches : '') + '</td><td class="r">' + num(s.d_main_m, ' m', 2) + '</td></tr>').join('');
+  return '<table><tr><td><b>neighbour</b></td><td><b>registered</b></td><td class="r"><b>matches kept</b></td><td class="r"><b>wall distance</b></td></tr>' + rows + '</table>' +
+    '<p>' + (g.d_img_m != null ? 'Wall plane at ' + num(g.d_img_m, ' m', 2) + ' from the main station, ' + num(g.ppm, ' px per m', 1) + '.' : 'No neighbour registered: ' + esc(g.status || '') + '.') + '</p>';
+}
+// The film is rendered apart from the head, and the pictures already on screen are kept (moved into the new markup)
+// so a new event does not reload them: /files and /frame answer with no-store.
+let lastFilm = null;
+function renderFilm(c, settings) {
+  const off = settings && settings.film === false;
+  const html = (off ? '<p class="empty">Film of the frames off: run with --map-film to see each frame, its masks and the warped views.</p>' : '') + (c ? film(c, settings) : '');
+  if (html === lastFilm) return;
+  lastFilm = html;
+  const box = $('film'), keep = {};
+  box.querySelectorAll('img[data-src]').forEach(i => { keep[i.dataset.src] = i; });
+  box.innerHTML = html;
+  box.querySelectorAll('img[data-src]').forEach(i => { const o = keep[i.dataset.src]; if (o) i.replaceWith(o); });
+  // A new step: scroll it into view and light it for 2 s, unless the user scrolled the panel (then "Follow" resumes).
+  const heads = box.querySelectorAll('h3');
+  if (heads.length > filmSteps && filmFollow && !calm()) {
+    const h = heads[heads.length - 1];
+    h.classList.add('fresh');
+    autoScrolling = true;
+    h.scrollIntoView({block: 'start'});   // instant: a smooth scroll is cut by the next repaint of the film
+    setTimeout(() => { h.classList.remove('fresh'); autoScrolling = false; }, 2000);
+  }
+  filmSteps = heads.length;
+}
+let filmSteps = 0, filmFollow = true, autoScrolling = false;
+// "How it works" opens on the first visit only (a per-viewer convenience; the page works without storage).
+try { if (!localStorage.getItem('ofs3_how_seen')) { document.getElementById('how').open = true; localStorage.setItem('ofs3_how_seen', '1'); } } catch (e) { document.getElementById('how').open = true; }
+['wheel', 'touchmove', 'keydown'].forEach(k => document.getElementById('side').addEventListener(k, () => { if (!autoScrolling && filmFollow) { filmFollow = false; nowFollow(); } }, {passive: true}));
+function nowFollow() {
+  const b = document.getElementById('follow');
+  // style.display, not hidden: the .btn rule sets a display that wins over the hidden attribute.
+  if (b) b.style.display = filmFollow ? 'none' : '';
+}
+// Mask layers of a case (server.py write_layers): transparent pngs on the orthophoto crop, listed in
+// cases/<case>/layers.json; each one switched on and off over the orthophoto. All off by default: the photograph first.
+const LAYERS = {}, LAYON = {};
+const layerBase = url => url.slice(0, url.lastIndexOf('/') + 1);
+function askLayers(name, url) {
+  if (name in LAYERS) return;
+  LAYERS[name] = null;
+  fetch(layerBase(url) + 'layers.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : {layers: []})
+    .then(d => { LAYERS[name] = d.layers || []; lastDetail = null; renderPanel(S); })
+    .catch(() => { LAYERS[name] = []; });
+}
+function overlays(name, url) {
+  const on = LAYON[name] || new Set();
+  return (LAYERS[name] || []).filter(l => on.has(l.id)).map(l => '<img class="lay' + (l.opaque ? ' opaque' : '') + '" src="' + esc(layerBase(url) + l.file) + '" alt="">').join('');
+}
+function layerBar(name, url) {
+  askLayers(name, url);
+  const list = LAYERS[name];
+  if (!list || !list.length) return list ? '<p class="empty">No mask layers for this case.</p>' : '';
+  const on = LAYON[name] || new Set();
+  const keys = list.filter(l => on.has(l.id)).flatMap(l => l.legend.map(([c, t]) => '<span class="key"><i style="background:' + esc(c) + '"></i>' + esc(t) + '</span>')).join('');
+  return '<div class="layers" role="group" aria-label="Mask layers">' + list.map(l => '<button class="btn' + (on.has(l.id) ? ' on' : '') + '" data-case="' + esc(name) + '" data-layer="' + esc(l.id) + '" aria-pressed="' + on.has(l.id) + '">' + esc(l.label) + '</button>').join('') +
+    '</div>' + (keys ? '<div class="laykeys">' + keys + '</div>' : '');
+}
+function ended(c) {
+  // measure: orthophoto/grade.py:15  (the share shown as "of the image not trusted" is u = R0 + R3, cells of the facade band that no station covers or that are masked)
+  const p = c.payload, name = c.name;
+  const url = p.orthophoto ? '/files/' + p.orthophoto.split('/').map(encodeURIComponent).join('/') : null;
+  const media = url ? '<div class="orthobox wait"><a class="ortho" href="' + esc(url) + '" target="_blank" rel="noopener"><img data-src="' + esc(url) + '" alt="Orthophoto of ' + esc(name) + '">' + overlays(name, url) + '</a><span class="imgnote">Image loading</span></div>' + layerBar(name, url) + '<p class="credit">Imagery &copy; Google Street View</p>'
+    : '<p class="empty">No orthophoto ' + esc(p.status) + '</p>';
+  const used = p.stations.filter(s => s.composed).length;
+  const lead = (p.grade ? 'Grade ' + esc(p.grade) + ', ' + esc(p.grade_name || '') : 'No grade') + ': ' + used + ' of ' + p.stations.length + ' stations used' +
+    (p.untrusted != null ? ', ' + pct(p.untrusted) + ' of the image not trusted' : '') + (p.width_m != null ? ', wall ' + num(p.width_m, ' m', 1) + ' wide' : '') + '.';
+  const st = p.stations.map(s => {
+    const o = openStation && openStation.name === name && openStation.role === s.role;
+    return '<details class="st" data-case="' + esc(name) + '" data-role="' + esc(s.role) + '"' + (o ? ' open' : '') + '><summary><div class="code"><i class="dot" style="' + stnDot(s) + '"></i>' + esc(role(s.role)) + '</div><div>' +
+      (s.composed ? 'composed' : 'left out') + '</div></summary><div class="more">' + (s.composed ? '' : esc(s.reason || 'no reason recorded') + '<br>') +
+      (s.lat == null ? esc(posNote || 'no position recorded') : s.lat.toFixed(6) + ' N, ' + s.lon.toFixed(6) + ' E') + (s.wall_distance_m != null ? '<br>wall distance ' + Number(s.wall_distance_m).toFixed(1) + ' m' : '') + '</div></details>';
+  }).join('');
+  return '<div class="head"><h1>' + esc(name) + '</h1></div><p class="lead">' + shape(p.grade, 16) + lead + '</p>' + stageBar(c) +
+    media + '<h2>Stations</h2>' + st;
+}
+let lastDetail = null, lastChips = null, lastTl = null, lastNewId = null;
+// A 2.8 MB reply over loopback is sometimes cut by a connection reset (measured: the same cut with the stock Python
+// http.server, with no browser, on fast reads), so a thumbnail that errors is asked again, up to 3 times, 400 ms apart.
+// The same reply over loopback is sometimes cut by a connection reset (measured with the stock Python
+// http.server, with no browser). A plain image tag then shows a grey box or a few painted rows. So the orthophoto is fetched
+// as bytes, accepted only when the body length equals Content-Length and the browser can decode it, and asked again
+// (cache-busting ?r=n, growing pause) up to 5 times. Until then the box says so. Every attempt is logged with console.info.
+const T0 = performance.now(), IMGS = {};
+function imgLog(url, n, what, extra) {
+  console.info('IMG try=' + n + ' ' + what + ' url=' + url + (extra ? ' ' + extra : '') + ' t=' + Math.round(performance.now() - T0) + 'ms');
+}
+// One attempt = one AbortController. The first byte must arrive within 5 s + 2 s per earlier try, and after that no gap
+// between chunks may exceed 4 s; otherwise the attempt is aborted and counts as a failed try (a stalled fetch
+// neither resolved nor threw, so the retry never ran).
+async function fetchBlob(url, n) {
+  const ctl = new AbortController();
+  let timer = setTimeout(() => ctl.abort(), 5000 + 2000 * n);
+  try {
+    const r = await fetch(n ? url + '?r=' + n : url, {cache: 'no-store', signal: ctl.signal});
+    if (!r.ok) throw new Error('http ' + r.status);
+    const reader = r.body.getReader(), parts = [];
+    let got = 0;
+    for (;;) {
+      clearTimeout(timer); timer = setTimeout(() => ctl.abort(), 4000);
+      const {done, value} = await reader.read();
+      if (done) break;
+      parts.push(value); got += value.length;
+    }
+    return {blob: new Blob(parts, {type: r.headers.get('content-type') || 'image/png'}), got, want: Number(r.headers.get('content-length'))};
+  } catch (err) {
+    throw ctl.signal.aborted ? new Error('timeout, attempt aborted') : err;
+  } finally { clearTimeout(timer); }
+}
+async function loadImg(url, n) {
+  const e = IMGS[url];
+  try {
+    const {blob, got, want} = await fetchBlob(url, n);
+    if (want && got !== want) throw new Error('short body ' + got + '/' + want);
+    const obj = URL.createObjectURL(blob);
+    const probe = new Image();
+    probe.src = obj;
+    await probe.decode();
+    imgLog(url, n, 'onload', 'bytes=' + got + ' nat=' + probe.naturalWidth + 'x' + probe.naturalHeight);
+    e.state = 'ok'; e.obj = obj;
+  } catch (err) {
+    imgLog(url, n, 'onerror', String(err && err.message || err));
+    if (n >= 5) { e.state = 'failed'; }
+    else { e.state = 'retry'; e.n = n + 1; setTimeout(() => loadImg(url, n + 1), 400 * (n + 1)); }
+  }
+  hydrateImgs();
+}
+function hydrateImgs() {
+  document.querySelectorAll('#detail .ortho img[data-src]').forEach(img => {
+    const url = img.dataset.src;
+    let e = IMGS[url];
+    if (!e) { e = IMGS[url] = {state: 'loading', n: 0}; loadImg(url, 0); }
+    const box = img.closest('.orthobox'), note = box && box.querySelector('.imgnote');
+    if (e.state === 'ok') {
+      if (img.getAttribute('src') !== e.obj) img.src = e.obj;
+      if (box) box.classList.remove('wait');
+      if (note) note.hidden = true;
+    } else if (note) {
+      if (e.state === 'failed') note.innerHTML = '<a href="' + esc(url) + '" target="_blank" rel="noopener">The image could not be loaded. Open it in a new tab.</a>';
+      else note.textContent = e.state === 'retry' ? 'Image still loading, retrying (' + e.n + ' of 5)' : 'Image loading';
+    }
+  });
+}
+
+function renderNow(st, name) {
+  let last = null;
+  for (let i = st.rows.length - 1; i >= 0; i--) { const r = st.rows[i]; if (r.edge || !TECH.has(r.ev.step)) { last = r; break; } }
+  const done = st.order.filter(n => st.cases[n].payload).length;
+  const head = name ? 'Case <b>' + esc(name) + '</b>, ' + done + ' of ' + st.order.length + ' finished' : 'Waiting for the first case';
+  const text = last ? (last.edge || plain(last.ev).text) : '';
+  const html = '<div style="display:flex;gap:8px;align-items:baseline"><span>' + head + '</span><button class="btn" id="follow" style="display:none">Follow the newest step</button></div>' +
+    (text ? '<small>Now: ' + esc(text) + (last ? ' (' + Number(last.t).toFixed(1) + ' s)' : '') + '</small>' : '');
+  const box = $('now');
+  $('side').style.setProperty('--barh', $('bar').offsetHeight + 'px');
+  if (box.dataset.k === html) return;
+  box.dataset.k = html;
+  box.innerHTML = html;
+  $('follow').onclick = () => { filmFollow = true; filmSteps = 0; lastFilm = null; nowFollow(); renderPanel(S); };
+  nowFollow();
+  if (!calm()) { box.classList.add('flash'); requestAnimationFrame(() => requestAnimationFrame(() => box.classList.remove('flash'))); }
+}
+function renderPanel(st) {
+  const name = shownName(st), c = name && st.cases[name];
+  renderNow(st, name);
+  const html = !c ? '<p class="empty">No case yet</p>' : c.payload ? ended(c) : running(c);
+  if (html !== lastDetail) { $('dhead').innerHTML = html; lastDetail = html; hydrateImgs(); }
+  renderFilm(c, st.settings);
+  const chips = st.order.map(n => { const k = st.cases[n]; return '<button data-c="' + esc(n) + '" class="' + (n === name ? 'on' : '') + '">' + (k.payload && SHAPE[k.payload.grade] ? shape(k.payload.grade, 12) : '<i style="background:' + (k.payload ? gcol(k.payload) : GREY) + '"></i>') + '' + esc(n) + '</button>'; }).join('');
+  if (chips !== lastChips) { $('chips').innerHTML = chips; lastChips = chips; }
+}
+function renderTimeline(st) {
+  const rows = st.rows.filter(r => !filter || (r.stage === filter)).slice(-MAX_ROWS).reverse();
+  const topId = st.rows.length ? st.rows[st.rows.length - 1].id : null;
+  const fresh = !calm() && lastNewId !== null && topId !== null && topId > lastNewId ? topId : null;
+  lastNewId = topId;
+  let plainTop = -1;
+  for (const r of st.rows) if (r.edge || !TECH.has(r.ev.step)) plainTop = r.pos;
+  const rowHtml = r => {
+    const cur = (!r.edge && TECH.has(r.ev.step)) ? '' : (r.pos === plainTop ? ' cur' : '');
+    if (r.edge) return '<div class="ev edge' + cur + (r.id === fresh ? ' new' : '') + '" data-id="' + r.id + '"><span class="t">' + Number(r.t).toFixed(1) + ' s</span><button class="s" data-pos="' + r.pos + '">' + esc(r.edge) + '</button></div>';
+    const ev = r.ev, p = plain(ev);
+    const dl = [['step', ev.step], ['value', typeof ev.value === 'object' ? JSON.stringify(ev.value) : String(ev.value)], ['source', ev.source], ['score', ev.score == null ? '' : ev.score],
+      ['evidence', JSON.stringify(ev.evidence || {}, null, 1)], ['case', ev.case]].map(x => '<dt>' + x[0] + '</dt><dd>' + esc(x[1]) + '</dd>').join('');
+    return '<div class="ev' + (TECH.has(ev.step) ? ' tech' : '') + cur + (r.id === fresh ? ' new' : '') + '" data-id="' + r.id + '"><span class="t">' + Number(r.t).toFixed(1) + ' s' + (st.order.length > 1 ? '<small>' + esc(r.case) + '</small>' : '') + '</span><div><button class="s" data-pos="' + r.pos + '">' + esc(p.text) +
+      (r.count > 1 ? '<span class="x">&times;' + r.count + '</span>' : '') + '</button><details' + (openRows.has(r.id) ? ' open' : '') + '><summary>Details</summary><dl>' + dl + '</dl></details></div></div>';
+  };
+  // Technical log: bookkeeping steps (memory, code version, view classifier) leave the main list; the toggle is closed
+  // unless the user opened it; it never opens by itself.
+  const isTech = r => !r.edge && TECH.has(r.ev.step);
+  const plainRows = rows.filter(r => !isTech(r)), techRows = rows.filter(isTech);
+  const html = plainRows.map(rowHtml).join('') + (techRows.length ? '<details class="tlog"' + (techLogOpen ? ' open' : '') +
+    '><summary>Technical log (' + techRows.length + ')</summary>' + techRows.map(rowHtml).join('') + '</details>' : '');
+  const key = html + '|' + filter;
+  if (key !== lastTl) { $('tl').innerHTML = html; lastTl = key; }
+  const f = $('flt');
+  f.style.display = filter ? 'inline-block' : 'none';
+  f.textContent = filter ? stageLabel(filter) + ' ×' : '';
+  f.setAttribute('aria-label', filter ? 'Clear the filter: ' + stageLabel(filter) : '');
+}
+// The header count follows the position in the events: "Finished" once run_end is reached, the time estimate only while the run goes on
+// and the newest event is shown.
+function renderProg(st) {
+  const done = st.order.filter(n => st.cases[n].payload).length;
+  const total = Math.max(PROG.total == null ? 0 : PROG.total, st.order.length);
+  const word = n => n === 1 ? 'case' : 'cases';
+  let t = '';
+  if (st.ended) t = 'Finished: ' + done + ' of ' + total + ' ' + word(total);
+  else if (total) {
+    t = 'Finished: ' + done + ' of ' + total + ' ' + word(total);
+    if (live && cursor === EVENTS.length && PROG.left_s != null) t += ', about ' + (PROG.left_s >= 90 ? Math.round(PROG.left_s / 60) + ' min' : Math.round(PROG.left_s) + ' s') + ' left (' + PROG.basis + ')';
+  }
+  $('prog').textContent = t;
+}
+function renderScrub(st) {
+  renderProg(st);
+  const N = EVENTS.length, s = $('slider');
+  s.max = N; s.value = cursor;
+  $('pos').textContent = cursor + ' / ' + N;
+  $('play').textContent = playing ? 'Pause' : 'Play';
+  $('play').setAttribute('aria-label', playing ? 'Pause' : 'Play the events');
+  $('speed').textContent = SPEEDS[speedIx] + 'x';
+  $('golive').classList.toggle('on', live && cursor === N);
+  $('mode').textContent = modeLabel(REPLAY, st.ended, RUN_ENDED);
+}
+function paint(st) {
+  S = st;
+  drawMap(st);
+  renderLegend(st);
+  renderPanel(st);
+  renderTimeline(st);
+  renderScrub(st);
+}
+// The one path: every change of position goes through go(); live poll, ?end=1, play, slider, keys and clicks all call it.
+function go(n, cam) {
+  n = Math.max(0, Math.min(EVENTS.length, n));
+  const prev = cursor;
+  cursor = n;
+  paint(state(EVENTS, n));
+  if (cam === 'follow' && n > prev) follow(prev, n); else if (cam === 'focus') focusOn(n);
+}
+
+// ---- play, slider, keys ----
+function stopPlay() { playing = false; clearTimeout(timer); }
+function tickPlay() {
+  if (!playing) return;
+  if (cursor >= EVENTS.length) { stopPlay(); live = true; renderScrub(S); return; }
+  go(cursor + 1, 'follow');
+  timer = setTimeout(tickPlay, 700 / SPEEDS[speedIx]);
+}
+function togglePlay() {
+  if (playing) { stopPlay(); renderScrub(S); return; }
+  if (!EVENTS.length) return;
+  if (cursor >= EVENTS.length) { pin = null; go(0); }
+  playing = true; live = false; pin = null;
+  renderScrub(S);
+  timer = setTimeout(tickPlay, 200);
+}
+function seek(n, cam) { stopPlay(); pin = null; live = n >= EVENTS.length; go(n, cam); }
+$('play').onclick = togglePlay;
+$('speed').onclick = () => { speedIx = (speedIx + 1) % SPEEDS.length; renderScrub(S); };
+$('golive').onclick = () => { seek(EVENTS.length, 'focus'); };
+let raf = 0, want = 0;
+$('slider').addEventListener('input', e => {
+  want = +e.target.value; stopPlay(); pin = null; live = want >= EVENTS.length;
+  if (!raf) raf = requestAnimationFrame(() => { raf = 0; go(want); });
+});
+$('slider').addEventListener('change', () => { focusOn(cursor); });
+$('tl').addEventListener('click', e => {
+  const b = e.target.closest('button.s');
+  if (!b) return;
+  const side = $('side'), tl = $('tl'), own = getComputedStyle(tl).overflowY === 'auto', sc = own ? tl : side, keep = sc.scrollTop;
+  seek(+b.dataset.pos, 'focus');
+  sc.scrollTop = keep;
+  const r = document.querySelector('#tl .ev.cur');
+  if (r) {
+    const top = own ? tl.getBoundingClientRect().top : $('bar').getBoundingClientRect().bottom, rr = r.getBoundingClientRect(), sr = sc.getBoundingClientRect();
+    if (rr.top < top + 4) sc.scrollTop -= top + 4 - rr.top;
+    else if (rr.bottom > sr.bottom - 4) sc.scrollTop += rr.bottom - sr.bottom + 4;
+  }
+});
+$('tl').addEventListener('toggle', e => {
+  if (e.target.classList && e.target.classList.contains('tlog')) { techLogOpen = e.target.open; return; }
+  const row = e.target.closest('.ev');
+  if (row) { if (e.target.open) openRows.add(+row.dataset.id); else openRows.delete(+row.dataset.id); }
+}, true);
+$('chips').addEventListener('click', e => {
+  const b = e.target.closest('button[data-c]');
+  if (b) { pin = b.dataset.c; paint(S); focusCase(pin); }
+});
+$('detail').addEventListener('click', e => {
+  const b = e.target.closest('button[data-stage]');
+  if (b) { const id = +b.dataset.stage; filter = filter === id ? 0 : id; paint(S); }
+  const y = e.target.closest('button[data-layer]');
+  if (y) {
+    const on = LAYON[y.dataset.case] = LAYON[y.dataset.case] || new Set();
+    on.has(y.dataset.layer) ? on.delete(y.dataset.layer) : on.add(y.dataset.layer);
+    lastDetail = null; renderPanel(S);
+  }
+});
+$('detail').addEventListener('toggle', e => {
+  const row = e.target.closest('.st');
+  if (row) openStation = e.target.open ? {name: row.dataset.case, role: row.dataset.role} : null;
+}, true);
+$('detail').addEventListener('mouseover', e => { const r = e.target.closest('.st'); if (r) hl(r.dataset.case, r.dataset.role, true); });
+$('detail').addEventListener('mouseout', e => { const r = e.target.closest('.st'); if (r) hl(r.dataset.case, r.dataset.role, false); });
+$('flt').onclick = () => { filter = 0; paint(S); };
+document.addEventListener('keydown', e => {
+  const t = e.target, tag = t.tagName;
+  if (tag === 'TEXTAREA' || (tag === 'INPUT' && t.type !== 'range') || t.isContentEditable) return;
+  if (e.key === 'Escape') {
+    if (filter) { filter = 0; paint(S); } else if (!$('input').hidden) $('addt').click();
+    return;
+  }
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === ' ' || e.code === 'Space') {
+    if (tag === 'BUTTON' || tag === 'SUMMARY' || tag === 'A') return;
+    e.preventDefault(); togglePlay();
+  } else if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && tag !== 'INPUT') {
+    e.preventDefault(); seek(cursor + (e.key === 'ArrowRight' ? 1 : -1) * (e.shiftKey ? 10 : 1), 'focus');
+  }
+});
+
+// ---- connection: events are read by byte offset and appended; the picture is painted by go() ----
+let offset = 0;
+function setLive(ok) { $('live').className = ok ? 'ok' : ''; $('live').title = ok ? 'live' : 'waiting'; }
+// ---- errors: one box for every failure, the words from live_map/errors.py (C.errors), never written twice ----
+// The code is the error_code of the answer; a log with none is read with the same patterns as the server (C.errorPatterns).
+const ERR_RX = C.errorPatterns.map(([c, p]) => [c, new RegExp(p)]);     // compiled once, at load
+function errCode(d, dflt) {
+  if (d && d.error_code && C.errors[d.error_code]) return d.error_code;
+  const t = d ? [d.error || '', d.log || '', (d.lines || []).join('\n')].join('\n') : '';
+  for (const [c, rx] of ERR_RX) if (rx.test(t)) return c;
+  return dflt || 'internal';
+}
+function errBox(code, detail, log, label) {
+  const e = C.errors[code] || C.errors.internal;
+  const more = [detail, log].filter(Boolean).join('\n');
+  return '<div class="errbox" data-code="' + esc(code) + '"><b>' + esc(label ? label + ': ' : '') + esc(e.title) + '</b>' +
+    '<p>' + esc(e.cause) + '</p><p><b>What to do:</b> ' + esc(e.todo) + '</p>' +
+    (more ? '<details><summary>details</summary><pre>' + esc(more) + '</pre></details>' : '') + '</div>';
+}
+function errOf(d, dflt, label) {
+  const code = errCode(d, dflt), said = d && d.error && d.error !== C.errors[code].title ? d.error : null;
+  return errBox(code, said, d && (d.log || (d.lines || []).join('\n')), label);
+}
+function stopWhy(reason) {
+  if (!reason) return '';
+  for (const [c, rx] of ERR_RX) if (rx.test(reason)) return ' ' + C.errors[c].title + ': ' + C.errors[c].todo;
+  return ' Reason: ' + reason + '.';
+}
+// The server is named unreachable after three pulls in a row fail (one failure is a blink, not an outage).
+let pullFails = 0;
+function setDown(on) {
+  let el = $('down');
+  if (!on) { if (el) el.remove(); return; }
+  if (el) return;
+  el = document.createElement('div');
+  el.id = 'down';
+  el.innerHTML = errBox('server_unreachable');
+  document.body.appendChild(el);
+}
+function resetAll() {
+  stopPlay();
+  Object.keys(LAY).forEach(k => { map.removeLayer(LAY[k].group); delete LAY[k]; });
+  REPLAY = RUN_ENDED = false;
+  EVENTS.length = 0; cursor = 0; pin = null; filter = 0; openRows.clear(); lastDetail = lastChips = lastTl = lastFilm = null; lastNewId = null;
+}
+// Station positions: the run stores pano ids only, the server resolves them in memory with the free metadata call and
+// never writes them (server.py StationPositions). A case drawn before they arrive is rebuilt once with them.
+let posAsked = 0, posNote = '';
+async function positions() {
+  try {
+    const d = await (await fetch('/stations', {cache: 'no-store'})).json();
+    posNote = d.ok ? '' : d.error_code && C.errors[d.error_code] ? C.errors[d.error_code].title + ': ' + (d.reason || '') : (d.reason || '');
+    const panos = d.panos || {}, pn = Object.keys(panos).length;
+    let any = pn !== PANOS_N;
+    PANOS = panos; PANOS_N = pn;
+    EVENTS.forEach(ev => {
+      if (ev.kind !== 'case_end' || !ev.payload) return;
+      const got = (d.cases || {})[ev.case] || {};
+      let changed = false;
+      (ev.payload.stations || []).forEach(s => {
+        const g = got[s.role];
+        if (s.lat == null && g && g.lat != null) { s.lat = g.lat; s.lon = g.lon; changed = true; }
+      });
+      if (changed && LAY[ev.case]) { map.removeLayer(LAY[ev.case].group); delete LAY[ev.case]; }
+      any = any || changed;
+    });
+    if (any || posNote) { lastDetail = null; go(cursor); }
+  } catch (e) { }
+}
+// A finished run opened without ?end=1 is played from its first event at the fastest speed, so the decisions are seen
+// in order; ?end=1 still opens the end state, and Play or the slider take over at any time.
+let firstPull = true;
+async function pull() {
+  const r = await fetch('/events?from=' + offset, {cache: 'no-store'});
+  if (!r.ok) throw new Error('events ' + r.status);
+  const d = await r.json();
+  if (d.reset) resetAll();
+  d.events.forEach(ev => EVENTS.push(ev));
+  if (d.events.some(e => e.kind === 'run_end')) RUN_ENDED = true;
+  offset = d.next;
+  // Positions are asked again when a case ends and when the run names new panoramas (a query or a pool event).
+  const asks = EVENTS.filter(e => e.kind === 'case_end' || e.kind === 'query' || e.kind === 'pool').length;
+  if (asks > posAsked) { posAsked = asks; positions(); }
+  if (firstPull) {
+    firstPull = false;
+    REPLAY = RUN_ENDED;
+    $('mode').textContent = modeLabel(REPLAY, false, RUN_ENDED);
+    if (!END && EVENTS.some(e => e.kind === 'run_end')) { speedIx = SPEEDS.length - 1; live = false; go(0); togglePlay(); return d.events.length; }
+  }
+  if (d.events.length || d.reset) { if (live) go(EVENTS.length, 'follow'); else renderScrub(S); }
+  return d.events.length;
+}
+
+async function progress() {
+  try {
+    const p = await (await fetch('/progress', {cache: 'no-store'})).json();
+    if (p.total == null) return;
+    PROG = p;
+    renderProg(S);
+  } catch (e) { }
+}
+
+async function tick() {
+  try { await pull(); setLive(true); pullFails = 0; setDown(false); } catch (e) { setLive(false); if (++pullFails >= 3) setDown(true); }
+  setTimeout(tick, 1000);
+}
+setInterval(progress, 3000);
+
+async function whole() {
+  try {
+    while (await pull() > 0) { }
+    await progress();
+    setLive(true);
+  } catch (e) { setLive(false); }
+  document.body.dataset.ready = '1';
+}
+go(0);
+END ? whole() : (progress(), tick());
+
+async function post(text, mode) {
+  try {
+    const r = await fetch('/targets?mode=' + mode, {method: 'POST', body: text, headers: {'Content-Type': 'text/plain; charset=utf-8'}});
+    const d = await r.json();
+    $('rej').innerHTML = (d.rejected || []).map(x => '<li>row ' + x.row + ' &laquo;' + esc(x.text) + '&raquo;: ' + esc(x.reason) + '</li>').join('');
+    $('cmd').style.display = d.command ? 'block' : 'none';
+    $('cmd').textContent = d.command || '';
+    if (d.command) $('note').textContent = d.accepted.length + ' target(s) valid, written to ' + d.file + '. The page does not start the run: copy the command.';
+    else $('note').innerHTML = d.error_code ? errOf(d) : esc(d.error ? d.error : 'No valid target.');
+  } catch (e) { $('note').innerHTML = errBox('server_unreachable'); }
+}
+$('validate').onclick = () => post($('targets').value, 'lines').then(loadSaved);
+// Targets on the map: while the targets card is open a click on the map adds that point as a line; every lat,lon line of
+// the box is drawn as a numbered ring (addresses are not geocoded here, so they are listed, not drawn).
+const TGT = L.featureGroup().addTo(map);
+function drawTargets() {
+  TGT.clearLayers();
+  $('targets').value.split('\n').map(s => s.trim()).filter(Boolean).forEach((s, i) => {
+    const m = s.match(/^(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)$/);
+    if (!m) return;
+    L.circleMarker([+m[1], +m[2]], {radius: 9, weight: 2.5, color: '#7B2D3B', fillColor: '#fff', fillOpacity: 0.9})
+      .bindTooltip(String(i + 1), {permanent: true, direction: 'center', className: 'asm'}).addTo(TGT);
+  });
+}
+$('targets').addEventListener('input', drawTargets);
+// Selection by clicks (server.py selection_estimate). Three things the run CLI can take, and only those:
+//   Points: each click is a lat,lon line of the box (the run CLI, one target per point).
+//   Street: two clicks are the ends; the side is left or right travelling from the first click (run/street.py --side);
+//           both sides are two runs of the street CLI.
+//   Area:   a click is the centre, a second click sets the radius (--radius-m); the run CLI takes a NAME, geocodes it and
+//           walks around the geocoder's centre, so the name must be typed and the clicked centre is only a drawing.
+const SEL = {mode: 'points', a: null, b: null, side: 'both', centre: null, radius: null, found: null};
+let RULES = null;
+fetch('/rules', {cache: 'no-store'}).then(r => r.json()).then(d => { RULES = d; selShow(); }).catch(() => {});
+const SELG = L.featureGroup().addTo(map);
+const ll = p => p.lat.toFixed(6) + ',' + p.lng.toFixed(6);
+const MODE_HINT = {
+  points: 'Click the map to add a point, or type one target per line.',
+  street: 'Click the first end of the street, then the second. Left and right are seen travelling from the first click.',
+  area: 'Click the centre, then click again to set the radius. Type the name of the street or neighbourhood: the run finds the area by its name.',
+};
+function selShow() {
+  document.querySelectorAll('#selmode button[data-m]').forEach(b => b.classList.toggle('on', b.dataset.m === SEL.mode));
+  document.querySelectorAll('#sides button').forEach(b => b.classList.toggle('on', b.dataset.s === SEL.side));
+  $('hint').textContent = MODE_HINT[SEL.mode];
+  $('pointsbox').hidden = SEL.mode !== 'points';
+  // style.display, not hidden: the .btn rule sets a display that wins over the hidden attribute.
+  $('csvlab').style.display = $('validate').style.display = SEL.mode === 'points' ? '' : 'none';
+  $('streetbox').hidden = SEL.mode !== 'street';
+  $('areabox').hidden = SEL.mode !== 'area';
+  SELG.clearLayers();
+  const ring = p => L.circleMarker(p, {radius: 7, weight: 2.5, color: '#7B2D3B', fillColor: '#fff', fillOpacity: 0.95});
+  if (SEL.mode === 'street') {
+    if (SEL.a) ring(SEL.a).bindTooltip('from', {permanent: true, direction: 'top', className: 'asm'}).addTo(SELG);
+    if (SEL.b) {
+      ring(SEL.b).bindTooltip('to', {permanent: true, direction: 'top', className: 'asm'}).addTo(SELG);
+      L.polyline([SEL.a, SEL.b], {color: '#7B2D3B', weight: 4, opacity: 0.85}).addTo(SELG);
+      // The points the command will walk: one every step_m on this straight line (server /rules, from run/street.py).
+      if (RULES) {
+        const n = Math.floor(map.distance(SEL.a, SEL.b) / RULES.step_m);
+        for (let i = 0; i <= n; i++) {
+          const f = n ? i / n : 0;
+          L.circleMarker([SEL.a.lat + f * (SEL.b.lat - SEL.a.lat), SEL.a.lng + f * (SEL.b.lng - SEL.a.lng)], {radius: 2, stroke: false, fillColor: '#14171a', fillOpacity: 0.8, interactive: false}).addTo(SELG);
+        }
+      }
+      // After the estimate: the stations it found (positions from the answer, held in this page only).
+      (SEL.found || []).forEach(f => f.network && f.network.stations.forEach(s =>
+        L.circleMarker(s, {radius: 6, weight: 2, color: '#14171a', fillColor: '#E69F00', fillOpacity: 1}).bindTooltip('station found for the ' + f.side + ' side', {direction: 'top'}).addTo(SELG)));
+      // Side marks: a short offset line on each chosen side, perpendicular to the street, at its middle.
+      const mid = L.latLng((SEL.a.lat + SEL.b.lat) / 2, (SEL.a.lng + SEL.b.lng) / 2);
+      const pa = map.latLngToLayerPoint(SEL.a), pb = map.latLngToLayerPoint(SEL.b), pm = map.latLngToLayerPoint(mid);
+      const dx = pb.x - pa.x, dy = pb.y - pa.y, len = Math.hypot(dx, dy) || 1;
+      const sides = SEL.side === 'both' ? ['left', 'right'] : [SEL.side];
+      sides.forEach(s => {
+        const k = s === 'left' ? 1 : -1, q = L.point(pm.x + k * 26 * dy / len, pm.y - k * 26 * dx / len);
+        L.polyline([mid, map.layerPointToLatLng(q)], {color: '#E69F00', weight: 3, dashArray: '4 3'}).addTo(SELG);
+        L.circleMarker(map.layerPointToLatLng(q), {radius: 3, color: '#E69F00', fillOpacity: 1}).bindTooltip(s, {permanent: true, direction: 'center', className: 'asm'}).addTo(SELG);
+      });
+    }
+  }
+  if (SEL.mode === 'area' && SEL.centre) {
+    ring(SEL.centre).bindTooltip('clicked centre', {permanent: true, direction: 'top', className: 'asm'}).addTo(SELG);
+    if (SEL.radius) L.circle(SEL.centre, {radius: SEL.radius, color: '#7B2D3B', weight: 2, fillOpacity: 0.06}).addTo(SELG);
+    if (SEL.geo && SEL.geo.lat != null) {
+      const g = L.latLng(SEL.geo.lat, SEL.geo.lon);
+      L.circleMarker(g, {radius: 7, weight: 2.5, color: '#0072B2', fillColor: '#0072B2', fillOpacity: 0.9}).bindTooltip('the run centres here', {permanent: true, direction: 'bottom', className: 'asm'}).addTo(SELG);
+      if (SEL.radius) L.circle(g, {radius: SEL.radius, color: '#0072B2', weight: 2, dashArray: '6 4', fillOpacity: 0}).addTo(SELG);
+      L.polyline([SEL.centre, g], {color: '#0072B2', weight: 1.5, dashArray: '3 3'}).addTo(SELG);
+    }
+  }
+  selCommand();
+  runShow();
+}
+// The CLI form of the selection, shown before any estimate. OUT is the folder of the map (the server fills its own).
+function selCommand() {
+  const box = $('selcmd'), gap = $('selgap');
+  let text = '', g = '';
+  if (SEL.mode === 'street') {
+    if (SEL.a && SEL.b) {
+      text = (SEL.side === 'both' ? ['left', 'right'] : [SEL.side]).map(s => 'python -m ofs3.run street --from=' + ll(SEL.a) + ' --to=' + ll(SEL.b) + ' --side ' + s + ' --out OUT').join('\n');
+      if (RULES) g = 'The run walks this straight line, one dot every ' + RULES.step_m + ' m. Each dot takes the Street View panorama within ' + RULES.snap_m + ' m, else within ' + RULES.walk_fallback_m + ' m; a dot farther from any road finds nothing. Click both ends on the road itself, not on the buildings.';
+    } else g = SEL.a ? 'Click the second end, on the road.' : 'Click the first end, on the road.';
+  } else if (SEL.mode === 'area') {
+    const name = $('areaname').value.trim();
+    if (SEL.centre && SEL.radius && name) text = 'python -m ofs3.run --out OUT --radius-m ' + Math.round(SEL.radius) + ' -- "' + name + '"';
+    g = 'The run cannot take a drawn circle: it geocodes the typed name and walks ' + (SEL.radius ? Math.round(SEL.radius) + ' m' : 'the radius') + ' around the geocoder’s centre. After the estimate the map shows that centre in blue next to yours.' +
+      (SEL.geo && SEL.geo.lat != null ? ' The geocoder read "' + (SEL.geo.label || '') + '" (' + (SEL.geo.kind || '') + '), ' + Math.round(map.distance(SEL.centre, L.latLng(SEL.geo.lat, SEL.geo.lon))) + ' m from your centre.' + (SEL.geo.one_building ? ' It is an address: the run takes it as one building, the radius is not used.' : '') : '');
+  }
+  box.hidden = !text;
+  box.textContent = text;
+  gap.textContent = g;
+}
+document.querySelectorAll('#selmode button[data-m]').forEach(b => { b.onclick = () => { if (SEL.mode !== b.dataset.m) $('est').innerHTML = ''; SEL.mode = b.dataset.m; selShow(); }; });
+document.querySelectorAll('#sides button').forEach(b => { b.onclick = () => { SEL.side = b.dataset.s; SEL.found = null; $('est').innerHTML = ''; selShow(); }; });
+// Run from the map: the server starts `follow` on frames already
+// owned (server.py Launcher) and answers with the address of the run's own live map; the page moves there. Nothing is
+// bought: the server holds only the frames given to serve --owned / --data-dir.
+var RUNINFO = null;   // var: selShow may call runShow before this line runs
+fetch('/run', {cache: 'no-store'}).then(r => r.json()).then(d => { RUNINFO = d; runShow(); }).catch(() => {});
+function runShow() {
+  const b = $('runbtn'), n = $('runnote'), d = RUNINFO;
+  const can = d && (SEL.mode === 'points' ? d.points : SEL.mode === 'street' ? d.street : false);
+  b.disabled = !can || (d && d.running);
+  n.textContent = !d ? '' : d.running ? 'A run is going: ' + (d.url ? new URL(d.url).port && location.protocol + '//' + location.hostname + ':' + new URL(d.url).port + '/' : '') : can ? 'Run composes the frames already bought for this selection and shows it live; nothing is bought.' + (SEL.mode === 'street' ? ' One side at a time.' : '')
+    : SEL.mode === 'area' ? 'An area starts with a paid survey: run it from a terminal.' : 'No owned frames for this kind: start the map with serve --owned INDEX (points) or --data-dir DIR (street).';
+}
+$('runbtn').onclick = async () => {
+  const b = $('runbtn'), n = $('runnote');
+  const body = SEL.mode === 'points' ? {kind: 'points', targets: $('targets').value}
+    : {kind: 'street', from: SEL.a ? [SEL.a.lat, SEL.a.lng] : null, to: SEL.b ? [SEL.b.lat, SEL.b.lng] : null, sides: SEL.side === 'both' ? ['left', 'right'] : [SEL.side]};
+  b.disabled = true;
+  n.textContent = 'Starting the run on owned frames...';
+  try {
+    const d = await (await fetch('/run', {method: 'POST', body: JSON.stringify(body), headers: {'Content-Type': 'application/json'}})).json();
+    if (!d.ok) { n.innerHTML = errOf(d, 'run_no_map', 'Not started'); b.disabled = false; return; }
+    // Same host name as this page, the run's own port: a page opened on 127.0.0.1 stays on 127.0.0.1.
+    const u = new URL(d.url); u.hostname = location.hostname;
+    n.innerHTML = 'Run started. Opening its live map: <a href="' + esc(u.href) + '">' + esc(u.href) + '</a>';
+    setTimeout(() => { location.href = u.href; }, 1200);
+  } catch (e) { n.innerHTML = errBox('server_unreachable'); b.disabled = false; }
+};
+$('selclear').onclick = () => {
+  Object.assign(SEL, {a: null, b: null, centre: null, radius: null, geo: null, found: null});
+  if (SEL.mode === 'points') { $('targets').value = ''; drawTargets(); }
+  $('est').innerHTML = '';
+  selShow();
+};
+$('areaname').addEventListener('input', () => { SEL.geo = null; selShow(); });
+map.on('zoomend', () => { if (SEL.mode === 'street' && SEL.b) selShow(); });
+map.on('click', e => {
+  if ($('input').hidden) return;
+  if (SEL.mode === 'street') {
+    if (!SEL.a || SEL.b) { SEL.a = e.latlng; SEL.b = null; } else SEL.b = e.latlng;
+    SEL.found = null; $('est').innerHTML = '';
+    selShow();
+    return;
+  }
+  if (SEL.mode === 'area') {
+    if (!SEL.centre || SEL.radius) { SEL.centre = e.latlng; SEL.radius = null; SEL.geo = null; } else SEL.radius = Math.max(1, map.distance(SEL.centre, e.latlng));
+    selShow();
+    return;
+  }
+  const t = $('targets'), line = ll(e.latlng);
+  t.value = (t.value.trim() ? t.value.replace(/\s*$/, '\n') : '') + line;
+  drawTargets();
+});
+// Paid run from the map (confirm the payment, then run to the end). The server quoted this
+// estimate (run_token, run_cap = its upper bound, run_usd); the page asks the confirmation inline, then posts the token.
+function payBox(r) {
+  if (!r || !r.run_token) return '';
+  return '<div class="paybox" data-token="' + esc(r.run_token) + '" data-cap="' + r.run_cap + '" data-usd="' + r.run_usd + '">' +
+    '<button class="btn pay">Buy and run from the map</button></div>';
+}
+$('est').addEventListener('click', async e => {
+  const box = e.target.closest('.paybox');
+  if (!box) return;
+  const {token, cap, usd} = box.dataset;
+  if (e.target.classList.contains('pay')) {
+    box.innerHTML = '<p><b>Pay up to ' + esc(usd) + ' USD for at most ' + esc(cap) + ' frames?</b> The frames are bought from Street View, then the run composes to the end and its map opens here.</p>' +
+      '<button class="btn on yes">Yes, pay and run</button> <button class="btn no">Cancel</button>';
+    return;
+  }
+  if (e.target.classList.contains('no')) { box.innerHTML = '<button class="btn pay">Buy and run from the map</button>'; return; }
+  if (!e.target.classList.contains('yes')) return;
+  box.innerHTML = '<p>Starting the purchase...</p>';
+  try {
+    const d = await (await fetch('/run', {method: 'POST', body: JSON.stringify({token: token, confirm: true}), headers: {'Content-Type': 'application/json'}})).json();
+    if (!d.ok) { box.innerHTML = errOf(d, 'run_no_map', 'Not started'); return; }
+    box.innerHTML = '<p>Buying at most ' + esc(String(d.cap)) + ' frames into ' + esc(d.frames) + ', then composing. Progress:</p><pre class="runlog"></pre>';
+    runWatch(box.querySelector('.runlog'));
+  } catch (err) { box.innerHTML = errBox('server_unreachable'); }
+});
+// Follow a paid run: the last lines of the child every 2 s; when the replayed map is served, move there.
+function runWatch(pre) {
+  let fails = 0;
+  const tick = async () => {
+    let d;
+    try { d = await (await fetch('/run', {cache: 'no-store'})).json(); fails = 0; } catch (e) {
+      if (++fails >= 3) { pre.outerHTML = errBox('server_unreachable'); return; }
+      setTimeout(tick, 4000); return;
+    }
+    pre.textContent = (d.lines || []).slice(-8).join('\n');
+    if (d.url && d.finished) { const u = new URL(d.url); u.hostname = location.hostname; pre.textContent += '\nOpening ' + u.href; setTimeout(() => { location.href = u.href; }, 1200); return; }
+    // An end with no map: the server named the cause (error_code); the box replaces the log, the log goes under details.
+    if (d.finished) { pre.outerHTML = errBox(errCode(d, 'run_exit'), null, (d.lines || []).slice(-20).join('\n')); return; }
+    setTimeout(tick, 2000);
+  };
+  tick();
+}
+// What the street estimate found that the clicks may not have meant: dots with no panorama, stations far from the line.
+function streetWarn(r) {
+  const n = r.network;
+  if (!n) return '';
+  const w = [];
+  if (n.points_without_panorama) w.push(n.points_without_panorama + ' of ' + n.points + ' dots found no panorama: that stretch is not covered');
+  if (n.max_off_line_m > n.warn_off_line_m) w.push('a station lies ' + n.max_off_line_m + ' m from your line: it may be on another street; click both ends on the road');
+  return '<p class="warn"><b>' + esc(r.side ? r.side + ' side: ' : '') + n.stations.length + ' stations found</b> (orange dots on the map)' + (w.length ? '. Check: ' + esc(w.join('; ')) + '.' : ', all within ' + n.warn_off_line_m + ' m of your line.') + '</p>';
+}
+// The answer of one estimate as text: frames and USD from the budget line, then the purchase command to copy.
+function estBlock(r, label) {
+  if (!r.ok) return errOf(r, 'estimate_failed', label);
+  const n = r.numbers;
+  // A zone with no address (run/__main__.py budget line): the cost known now is the survey; each building found adds
+  // per_lo to per_hi frames, a count the survey itself decides.
+  if (n.stations == null && !n.targets && n.sides) {
+    return '<p>' + (label ? '<b>' + esc(label) + ':</b> ' : '') + '<b>' + n.survey + ' survey frames, ' + n.usd_survey + ' USD</b> to find the buildings along ' + n.sides + ' street sides; then ' + n.per_lo + ' to ' + n.per_hi + ' frames for each building found (their number is known only after the survey). The cap of this command covers the survey only: raise --cap-frames once the survey says how many buildings it found.</p>' +
+      '<div class="cmdbox" style="display:block">' + esc(r.purchase) + '</div>';
+  }
+  const what = n.stations != null ? n.points + ' points, ' + n.stations + ' stations, ' + n.targets + ' compositions'
+    : n.targets + (n.targets === 1 ? ' address' : ' addresses') + (n.survey ? ', plus ' + n.survey + ' survey frames (' + n.usd_survey + ' USD) to find the buildings' : '');
+  return '<p>' + (label ? '<b>' + esc(label) + ':</b> ' : '') + '<b>' + n.lo + ' to ' + n.hi + ' frames, ' + n.usd_lo + ' to ' + n.usd_hi + ' USD</b> for ' + what + '.</p>' +
+    '<div class="cmdbox" style="display:block">' + esc(r.purchase) + '</div>' + payBox(r);
+}
+// Estimate of a street or an area: the JSON body of server.py selection_estimate; free metadata calls, nothing bought.
+async function selEstimate() {
+  const box = $('est');
+  let body;
+  if (SEL.mode === 'street') {
+    if (!SEL.a || !SEL.b) { box.textContent = 'Click both ends of the street first.'; return; }
+    body = {kind: 'street', from: [SEL.a.lat, SEL.a.lng], to: [SEL.b.lat, SEL.b.lng], sides: SEL.side === 'both' ? ['left', 'right'] : [SEL.side]};
+  } else {
+    if (!SEL.centre || !SEL.radius) { box.textContent = 'Click the centre, then the radius.'; return; }
+    body = {kind: 'area', name: $('areaname').value.trim(), radius_m: Math.round(SEL.radius)};
+  }
+  box.innerHTML = 'Estimating with free metadata calls, nothing is bought. A long street or a wide area takes a few minutes.';
+  const r = await fetch('/estimate', {method: 'POST', body: JSON.stringify(body), headers: {'Content-Type': 'application/json'}});
+  const d = await r.json();
+  if (d.centre && d.centre.error_code) { box.innerHTML = errOf(d.centre, 'geocode_failed', 'Centre'); return; }
+  if (d.centre) {
+    SEL.geo = d.centre;
+    selShow();
+    // Show both centres: the one clicked and the one the run will use.
+    if (d.centre.lat != null) map.fitBounds(L.latLngBounds([SEL.centre, L.latLng(d.centre.lat, d.centre.lon)]).pad(0.2), {paddingTopLeft: [420, 60], paddingBottomRight: [520, 150]});
+  }
+  if (d.error && !d.results) { box.innerHTML = errOf(d, 'bad_selection'); return; }
+  if (SEL.mode === 'street') { SEL.found = d.results || []; selShow(); }
+  const parts = (d.results || []).map(x => streetWarn(x) + estBlock(x, x.side ? x.side + ' side' : ''));
+  box.innerHTML = parts.join('') + (parts.length ? '<p>Nothing was bought. To buy, use the button of a side, or copy its command into a terminal and set DATA_DIR to the folder of the frames.</p>' : '');
+}
+// Estimate: the run CLI with no purchase flag, on the server (server.py run_estimate): free metadata calls, nothing
+// bought. The purchase is given as a command to copy; buying stays a typed act in a terminal.
+$('estimate').onclick = async () => {
+  const b = $('estimate'), box = $('est');
+  if (SEL.mode !== 'points') {
+    b.disabled = true;
+    try { await selEstimate(); } catch (e) { box.innerHTML = errBox('server_unreachable'); } finally { b.disabled = false; loadSaved(); }
+    return;
+  }
+  b.disabled = true;
+  box.innerHTML = 'Estimating with free metadata calls, nothing is bought. A long street takes a few minutes.';
+  try {
+    const r = await fetch('/estimate?mode=lines', {method: 'POST', body: $('targets').value, headers: {'Content-Type': 'text/plain; charset=utf-8'}});
+    const d = await r.json();
+    $('rej').innerHTML = (d.rejected || []).map(x => '<li>row ' + x.row + ' &laquo;' + esc(x.text) + '&raquo;: ' + esc(x.reason) + '</li>').join('');
+    if (!d.ok) { box.innerHTML = errOf(d, d.log ? 'estimate_failed' : 'bad_selection'); return; }
+    const n = d.numbers;
+    box.innerHTML = '<p><b>' + n.lo + ' to ' + n.hi + ' frames, ' + n.usd_lo + ' to ' + n.usd_hi + ' USD</b> for ' + n.targets + (n.targets === 1 ? ' address' : ' addresses') +
+      (n.survey ? ', plus ' + n.survey + ' survey frames (' + n.usd_survey + ' USD) to find the buildings' : '') + '.</p>' +
+      '<p>Nothing was bought. To buy, use the button below, or copy this command into a terminal and set DATA_DIR to the folder of the frames:</p>' +
+      '<div id="buycmd" style="display:block" class="cmdbox">' + esc(d.purchase) + '</div><div class="row"><button class="btn" id="copybuy">Copy the purchase command</button></div>' + payBox(d);
+    $('copybuy').onclick = () => navigator.clipboard.writeText(d.purchase).then(() => { $('copybuy').textContent = 'Copied'; }, () => { $('copybuy').textContent = 'Select the text above and copy it'; });
+  } catch (e) { box.innerHTML = errBox('server_unreachable'); }
+  finally { b.disabled = false; loadSaved(); }
+};
+// Saved inputs (server.py GET /inputs, live_map/inputs.py): the points, street sides and areas chosen on any map or typed
+// in a terminal, newest first. One click draws the selection and loads it into this card, so Estimate, Run and Buy act on
+// it exactly as on a selection made now: there is no purchase path of its own.
+var SAVED = [];
+function savedText(e) {
+  if (e.kind === 'points') return e.targets.length + (e.targets.length === 1 ? ' point: ' : ' points: ') + e.targets.slice(0, 2).join(' | ') + (e.targets.length > 2 ? ' ...' : '');
+  if (e.kind === 'street') return 'street ' + e.from + ' to ' + e.to + ', ' + (e.sides.length === 2 ? 'both sides' : e.sides[0] + ' side');
+  return 'area ' + e.name + ', ' + Math.round(e.radius_m) + ' m';
+}
+function renderSaved() {
+  $('savedbox').hidden = !SAVED.length;
+  $('saved').innerHTML = SAVED.map((e, i) => '<li><button type="button" class="btn" data-i="' + i + '" title="' + esc(e.command) + '"><b>' +
+    esc(String(e.last_used || e.saved_at || '').replace('T', ' ').slice(0, 16)) + '</b> ' + esc(savedText(e)) + '</button></li>').join('');
+}
+async function loadSaved() {
+  try { SAVED = (await (await fetch('/inputs', {cache: 'no-store'})).json()).inputs || []; } catch (e) { SAVED = []; }
+  renderSaved();
+}
+function useSaved(e) {
+  if (!e) return;
+  $('est').innerHTML = ''; $('rej').innerHTML = ''; $('note').textContent = '';
+  Object.assign(SEL, {mode: e.kind, a: null, b: null, centre: null, radius: null, geo: null, found: null});
+  const pts = [];
+  if (e.kind === 'points') {
+    $('targets').value = e.targets.join('\n');
+    e.targets.forEach(s => { const m = s.match(/^\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*$/); if (m) pts.push([+m[1], +m[2]]); });
+    drawTargets();
+  } else if (e.kind === 'street') {
+    const p = s => { const [la, lo] = s.split(',').map(Number); return L.latLng(la, lo); };
+    SEL.a = p(e.from); SEL.b = p(e.to); SEL.side = e.sides.length === 2 ? 'both' : e.sides[0];
+    pts.push([SEL.a.lat, SEL.a.lng], [SEL.b.lat, SEL.b.lng]);
+    TGT.clearLayers();
+  } else {
+    $('areaname').value = e.name; SEL.radius = e.radius_m; SEL.centre = map.getCenter();
+    $('note').textContent = 'Saved area: the run finds "' + e.name + '" by its name; the circle is drawn at the centre of the map.';
+    TGT.clearLayers();
+  }
+  selShow();
+  if (pts.length) map.fitBounds(L.latLngBounds(pts).pad(0.3), {paddingTopLeft: [420, 60], paddingBottomRight: [520, 150]});
+}
+$('saved').addEventListener('click', ev => { const b = ev.target.closest('button[data-i]'); if (b) useSaved(SAVED[+b.dataset.i]); });
+$('addt').addEventListener('click', loadSaved);
+loadSaved();
+$('csv').onchange = ev => {
+  const f = ev.target.files[0];
+  if (f) f.text().then(t => post(t, 'csv'));
+};
+</script>
+</body></html>

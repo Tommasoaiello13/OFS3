@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, or results produced with it, in a publication,
+  please cite the thesis given under preferred-citation.
+type: software
+title: >-
+  OF-S³: occlusion-aware facade orthophotos from street-level imagery by
+  segmentation, separation and station fusion
+authors:
+  - family-names: Aiello
+    given-names: Tommaso
+license: PolyForm-Noncommercial-1.0.0
+version: 0.1.0
+date-released: "2026-12-14"
+repository-code: "https://github.com/TommasoAiello13/OFS3"
+keywords:
+  - facade orthophoto
+  - street-level imagery
+  - semantic segmentation
+  - computer vision
+  - Street View
+  - urban building energy modelling
+  - building renovation
+  - building facades
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's thesis"
+  title: >-
+    Scalable, Automatic Methodology for Facade Orthophotos from Street-Level
+    Imagery: OF-S³, Computer Vision Pipeline for Building Renovation Data &
+    Urban Energy Modelling
+  authors:
+    - family-names: Aiello
+      given-names: Tommaso
+  institution:
+    name: Politecnico di Milano
+  year: 2026
+  notes: "Supervisor: Prof. Andrea Giovanni Mainini"

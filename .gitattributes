@@ -1,0 +1,6 @@
+# Keep the tree byte for byte as committed on every platform. Git for Windows checks text out with CRLF by default
+# (core.autocrlf=true), which would change the SHA-256 of the files the code verifies.
+* text=auto eol=lf
+
+# Checked by SHA-256 at load time (separation/model.py, check_artefact): never convert their line endings.
+separation/artefacts/*.json -text
