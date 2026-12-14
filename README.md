@@ -14,6 +14,7 @@
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-2B3238">
   <a href="CITATION.cff"><img alt="Cite" src="https://img.shields.io/badge/cite-CITATION.cff-935B1A"></a>
   <a href="https://doi.org/10.5281/zenodo.25190721"><img alt="DOI 10.5281/zenodo.25190721" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25190721-5C7184"></a>
+  <a href="https://huggingface.co/TommasoAiello13/ofs3-weights"><img alt="Weights on Hugging Face" src="https://img.shields.io/badge/weights-Hugging%20Face-5C7184"></a>
 </p>
 
 - **Automatic.** Give a point, an address or a place: it finds the stations and composes the wall by itself.
@@ -56,11 +57,11 @@ cloud or city model at run time.
 
 ## How it works
 
-<p align="center"><picture>
+<p align="center"><a href="docs/assets/ofs3_module_map_full.png"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/ofs3_module_map_dark.png">
   <img alt="OF-S3 module map: the run and acquisition, the models on each frame and where each answer goes, the case, the composition and the outputs" src="docs/assets/ofs3_module_map.png" width="100%">
-</picture><br>
-<sub>How the modules call each other, and where the answer of each model goes.</sub></p>
+</picture></a><br>
+<sub>How the modules call each other, and where the answer of each model goes. Full size: <a href="docs/assets/ofs3_module_map_full.png">PNG</a></sub></p>
 
 <details>
 <summary><b>The four steps, the modules and the repository layout</b></summary>
