@@ -13,6 +13,7 @@
   <a href="LICENSE"><img alt="Licence: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/licence-PolyForm%20Noncommercial%201.0.0-7B2D3B"></a>
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-2B3238">
   <a href="CITATION.cff"><img alt="Cite" src="https://img.shields.io/badge/cite-CITATION.cff-935B1A"></a>
+  <a href="https://doi.org/10.5281/zenodo.25190721"><img alt="DOI 10.5281/zenodo.25190721" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25190721-5C7184"></a>
 </p>
 
 - **Automatic.** Give a point, an address or a place: it finds the stations and composes the wall by itself.
@@ -55,6 +56,9 @@ cloud or city model at run time.
 
 ## How it works
 
+<p align="center"><img alt="OF-S3 module map: the run and acquisition, the models on each frame and where each answer goes, the case, the composition and the outputs" src="docs/assets/ofs3_module_map.png" width="100%"><br>
+<sub>How the modules call each other, and where the answer of each model goes.</sub></p>
+
 <details>
 <summary><b>The four steps, the modules and the repository layout</b></summary>
 
@@ -63,7 +67,7 @@ The graphical abstract at the top of the README draws these four steps.
 | step | what happens | modules |
 |---|---|---|
 | **1. Find the stations** | From an address, a point or a street, the free panorama metadata give the camera stations that face each building and the street direction. | `acquisition/`, `geometry/` |
-| **2. Read each view** | Every frame is segmented into 19 classes (Mask2Former), the central building is separated from its neighbours, a probe on DINOv2 features and a three way rule decide which views are kept and which station is the main one, the wall foot and the truncation of the top are read. The wall distance is taken from the foot row with a camera height of 2.5 m\*. | `segmentation/`, `separation/`, `view_class/`, `truncation/` |
+| **2. Read each view** | Every frame is segmented into 19 classes (Mask2Former), the central building is separated from its neighbours, a probe on DINOv2 features and a three way rule judge each view and the main station (the run records their answer; with `--view-rule apply` a main station judged unfit ends its target), the wall foot and the truncation of the top are read. The wall distance is taken from the foot row with a camera height of 2.5 m\*. | `segmentation/`, `separation/`, `view_class/`, `truncation/` |
 | **3. Compose the wall** | The stations are registered on the wall plane of the main station, each side station refined by a second, denser matching pass, and an outer station through the near one of its side; each cell takes the station that sees it clear, light is balanced across stations and blended; what nobody sees is hatched. | `orthophoto/` |
 | **4. Record everything** | Each facade gets its orthophoto, a per-pixel provenance map, a grade, the capture date of every station, every fallback alert and the SHA-256 of its outputs; a report and a map read the run folder. | `record/`, `report/`, `live_map/` |
 
@@ -78,7 +82,7 @@ uses 2.5 m everywhere.</sub>
 |---|---|
 | `acquisition/` | free survey, plan, purchase of Street View frames under a cap, spend ledger |
 | `geometry/` | street direction, pinhole camera, tilt, wall foot row |
-| `view_class/` | keep or drop a view, three way rule for the main station |
+| `view_class/` | judges each view, three way rule for the main station |
 | `segmentation/` | 19 class label map, building masks |
 | `separation/` | central building among the building instances |
 | `truncation/` | is the top of the building inside the frame, which pitches a facade needs |
@@ -431,6 +435,24 @@ on Hugging Face `transformers` and on OpenCV. The geometry follows Hartley and Z
 Computer Vision*; the blending follows Brown and Lowe (IJCV 2007). The full list of references is in the thesis.
 
 ## How to cite
+
+The software is archived on Zenodo: [10.5281/zenodo.25190721](https://doi.org/10.5281/zenodo.25190721) always
+resolves to the latest version; version 0.1.0 is [10.5281/zenodo.25190722](https://doi.org/10.5281/zenodo.25190722).
+
+```bibtex
+@software{aiello_ofs3_software,
+  author    = {Aiello, Tommaso},
+  title     = {{OF-S\textsuperscript{3}}: occlusion-aware facade orthophotos from street-level imagery by
+               segmentation, separation and station fusion},
+  year      = {2026},
+  version   = {0.1.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25190722},
+  url       = {https://doi.org/10.5281/zenodo.25190722}
+}
+```
+
+The thesis that describes the method:
 
 ```bibtex
 @mastersthesis{aiello_ofs3_thesis,

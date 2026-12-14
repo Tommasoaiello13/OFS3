@@ -12,6 +12,14 @@ authors:
 license: PolyForm-Noncommercial-1.0.0
 version: 0.1.0
 date-released: "2026-12-14"
+doi: 10.5281/zenodo.25190721
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25190721
+    description: All versions on Zenodo (resolves to the latest)
+  - type: doi
+    value: 10.5281/zenodo.25190722
+    description: Version 0.1.0 on Zenodo
 repository-code: "https://github.com/TommasoAiello13/OFS3"
 keywords:
   - facade orthophoto
